@@ -1,0 +1,706 @@
+[
+    {
+        "file_name": "11500441172762_how-can-i-remove-agents-from-my-account.md",
+        "file_path": "C:\\data\\help_articles\\11500441172762_how-can-i-remove-agents-from-my-account.md",
+        "article_id": "11500441172762",
+        "title": "How can I remove agents from my account?",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11500441172762-How-can-I-remove-agents-from-my-account",
+        "updated_at": "2026-12-09T15:39:10Z",
+        "sections": [
+            "Question",
+            "Answer"
+        ],
+        "chunk_count": 2
+    },
+    {
+        "file_name": "11503885941402_configuring-spam-and-junk-email-filtering.md",
+        "file_path": "C:\\data\\help_articles\\11503885941402_configuring-spam-and-junk-email-filtering.md",
+        "article_id": "11503885941402",
+        "title": "Configuring spam and junk email filtering",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11503885941402-Configuring-spam-and-junk-email-filtering",
+        "updated_at": "2026-12-03T00:43:06Z",
+        "sections": [
+            "Introduction",
+            "About spam and junk email filtering in Zendesk",
+            "Understanding your configuration options",
+            "Protections that always apply",
+            "Configure spam and junk email filtering",
+            "Article Q&A"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11506247363354_what-options-do-i-have-to-review-when-agents-sign-in-or-out.md",
+        "file_path": "C:\\data\\help_articles\\11506247363354_what-options-do-i-have-to-review-when-agents-sign-in-or-out.md",
+        "article_id": "11506247363354",
+        "title": "What options do I have to review when agents sign in or out?",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11506247363354-What-options-do-I-have-to-review-when-agents-sign-in-or-out",
+        "updated_at": "2026-11-17T16:08:15Z",
+        "sections": [
+            "Question",
+            "Answer"
+        ],
+        "chunk_count": 2
+    },
+    {
+        "file_name": "11507148037530_troubleshooting-gmail-fallback.md",
+        "file_path": "C:\\data\\help_articles\\11507148037530_troubleshooting-gmail-fallback.md",
+        "article_id": "11507148037530",
+        "title": "Troubleshooting Gmail fallback",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11507148037530-Troubleshooting-Gmail-fallback",
+        "updated_at": "2026-11-24T16:05:09Z",
+        "sections": [
+            "Introduction"
+        ],
+        "chunk_count": 1
+    },
+    {
+        "file_name": "11509663231770_using-the-messaging-migration-assistant-to-move-from-chat-to-messaging.md",
+        "file_path": "C:\\data\\help_articles\\11509663231770_using-the-messaging-migration-assistant-to-move-from-chat-to-messaging.md",
+        "article_id": "11509663231770",
+        "title": "Using the Messaging Migration Assistant to move from Chat to messaging",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11509663231770-Using-the-Messaging-Migration-Assistant-to-move-from-Chat-to-messaging",
+        "updated_at": "2026-11-25T17:06:42Z",
+        "sections": [
+            "Introduction",
+            "About the Messaging Migration Assistant",
+            "Using the Messaging Migration Assistant",
+            "Article Q&A"
+        ],
+        "chunk_count": 4
+    },
+    {
+        "file_name": "11519443595802_managing-recurring-tasks-for-a-team-member-in-wfm.md",
+        "file_path": "C:\\data\\help_articles\\11519443595802_managing-recurring-tasks-for-a-team-member-in-wfm.md",
+        "article_id": "11519443595802",
+        "title": "Managing recurring tasks for a team member in WFM",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11519443595802-Managing-recurring-tasks-for-a-team-member-in-WFM",
+        "updated_at": "2026-12-08T16:07:10Z",
+        "sections": [
+            "Introduction",
+            "Understanding recurring tasks",
+            "Creating a recurring task",
+            "Editing recurring tasks for an agent",
+            "Deleting a recurring task",
+            "Article Q&A"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11519854019866_joining-a-contact-center-video-call-as-an-end-user.md",
+        "file_path": "C:\\data\\help_articles\\11519854019866_joining-a-contact-center-video-call-as-an-end-user.md",
+        "article_id": "11519854019866",
+        "title": "Joining a Contact Center video call as an end user",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11519854019866-Joining-a-Contact-Center-video-call-as-an-end-user",
+        "updated_at": "2026-11-17T09:45:39Z",
+        "sections": [
+            "Introduction",
+            "Joining a video call",
+            "Using video call controls",
+            "Ending a video call",
+            "Article Q&A"
+        ],
+        "chunk_count": 5
+    },
+    {
+        "file_name": "11520155412506_release-notes-through-2026-11-13.md",
+        "file_path": "C:\\data\\help_articles\\11520155412506_release-notes-through-2026-11-13.md",
+        "article_id": "11520155412506",
+        "title": "Release notes through 2026-11-13",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11520155412506-Release-notes-through-2026-11-13",
+        "updated_at": "2026-11-23T16:47:28Z",
+        "sections": [
+            "Introduction",
+            "Admin Center",
+            "App Marketplace",
+            "Products with no updates this week"
+        ],
+        "chunk_count": 4
+    },
+    {
+        "file_name": "11521094901530_using-video-calling-with-screen-sharing-in-contact-center.md",
+        "file_path": "C:\\data\\help_articles\\11521094901530_using-video-calling-with-screen-sharing-in-contact-center.md",
+        "article_id": "11521094901530",
+        "title": "Using video calling with screen sharing in Contact Center",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11521094901530-Using-video-calling-with-screen-sharing-in-Contact-Center",
+        "updated_at": "2026-11-17T10:12:50Z",
+        "sections": [
+            "Introduction",
+            "Preparing for a video call",
+            "Starting a video call",
+            "Using video call controls",
+            "Ending a video call",
+            "Article Q&A"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11521269322010_forethought-installing-and-using-the-forethought-ai-studio-cli.md",
+        "file_path": "C:\\data\\help_articles\\11521269322010_forethought-installing-and-using-the-forethought-ai-studio-cli.md",
+        "article_id": "11521269322010",
+        "title": "(Forethought) Installing and using the Forethought AI Studio CLI",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11521269322010--Forethought-Installing-and-using-the-Forethought-AI-Studio-CLI",
+        "updated_at": "2026-12-09T16:28:36Z",
+        "sections": [
+            "Introduction",
+            "Before you start",
+            "Installing the Forethought AI Studio CLI",
+            "Signing in",
+            "Approving changes",
+            "Using from a coding agent",
+            "Updating the CLI",
+            "Signing out and uninstalling",
+            "Article Q&A"
+        ],
+        "chunk_count": 9
+    },
+    {
+        "file_name": "11526622638106_service-incident-november-16-2026-zendesk-support-pod-29-unable-to-load-tickets-.md",
+        "file_path": "C:\\data\\help_articles\\11526622638106_service-incident-november-16-2026-zendesk-support-pod-29-unable-to-load-tickets-.md",
+        "article_id": "11526622638106",
+        "title": "Service Incident - November 16, 2026 - Zendesk Support | Pod 29 - Unable to load tickets and messaging triggers not running",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11526622638106-Service-Incident-November-16-2026-Zendesk-Support-Pod-29-Unable-to-load-tickets-and-messaging-triggers-not-running",
+        "updated_at": "2026-11-19T17:06:37Z",
+        "sections": [
+            "Summary",
+            "Timeline",
+            "Root Cause Analysis",
+            "Resolution",
+            "Remediation Items",
+            "FOR MORE INFORMATION"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11527357381274_why-is-the-whatsapp-composer-missing-in-agent-workspace.md",
+        "file_path": "C:\\data\\help_articles\\11527357381274_why-is-the-whatsapp-composer-missing-in-agent-workspace.md",
+        "article_id": "11527357381274",
+        "title": "Why is the WhatsApp composer missing in Agent Workspace?",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11527357381274-Why-is-the-WhatsApp-composer-missing-in-Agent-Workspace",
+        "updated_at": "2026-11-24T16:05:42Z",
+        "sections": [
+            "Question",
+            "Answer"
+        ],
+        "chunk_count": 2
+    },
+    {
+        "file_name": "11528500924058_why-do-i-receive-the-error-language-was-not-recognized-in-ai-agents.md",
+        "file_path": "C:\\data\\help_articles\\11528500924058_why-do-i-receive-the-error-language-was-not-recognized-in-ai-agents.md",
+        "article_id": "11528500924058",
+        "title": "Why do I receive the error \"language was not recognized\" in AI agents?",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11528500924058-Why-do-I-receive-the-error-language-was-not-recognized-in-AI-agents",
+        "updated_at": "2026-11-24T16:05:31Z",
+        "sections": [
+            "Question",
+            "Answer"
+        ],
+        "chunk_count": 2
+    },
+    {
+        "file_name": "11532225410970_viewing-your-teams-performance-with-zendesk-year-in-review-eap.md",
+        "file_path": "C:\\data\\help_articles\\11532225410970_viewing-your-teams-performance-with-zendesk-year-in-review-eap.md",
+        "article_id": "11532225410970",
+        "title": "Viewing your team's performance with Zendesk year in review (EAP)",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11532225410970-Viewing-your-team-s-performance-with-Zendesk-year-in-review-EAP",
+        "updated_at": "2026-12-10T17:58:19Z",
+        "sections": [
+            "Introduction",
+            "About Zendesk year in review",
+            "Accessing Zendesk year in review",
+            "Exploring your year in review",
+            "Understanding how your year in review is calculated",
+            "Your core metrics",
+            "Resolution and efficiency",
+            "How your team automates via macros and action flows",
+            "How your team automates via AI, auto assist, and custom agents",
+            "Your champions",
+            "Agent improvements",
+            "Frequently asked questions",
+            "Who can see Zendesk year in review?",
+            "Why don’t I see a particular metric or section?",
+            "Are estimated savings exact?",
+            "Can I use Zendesk year in review instead of Explore or agentic analytics?",
+            "Article Q&A"
+        ],
+        "chunk_count": 17
+    },
+    {
+        "file_name": "11533588435354_workflow-setting-up-ai-agent-responses-to-typed-text-instead-of-button-selection.md",
+        "file_path": "C:\\data\\help_articles\\11533588435354_workflow-setting-up-ai-agent-responses-to-typed-text-instead-of-button-selection.md",
+        "article_id": "11533588435354",
+        "title": "Workflow: Setting up AI agent responses to typed text instead of button selections",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11533588435354-Workflow-Setting-up-AI-agent-responses-to-typed-text-instead-of-button-selections",
+        "updated_at": "2026-11-25T17:06:20Z",
+        "sections": [
+            "Introduction"
+        ],
+        "chunk_count": 1
+    },
+    {
+        "file_name": "11537138527898_configuring-organization-hierarchy.md",
+        "file_path": "C:\\data\\help_articles\\11537138527898_configuring-organization-hierarchy.md",
+        "article_id": "11537138527898",
+        "title": "Configuring organization hierarchy",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11537138527898-Configuring-organization-hierarchy",
+        "updated_at": "2026-12-10T19:02:21Z",
+        "sections": [
+            "Introduction",
+            "Understanding organization hierarchy",
+            "Considerations",
+            "Enabling organization hierarchy on your account",
+            "Setting an organization's parent",
+            "Setting end-user access to tickets within the organization hierarchy",
+            "Article Q&A"
+        ],
+        "chunk_count": 7
+    },
+    {
+        "file_name": "11538186344602_service-incident-november-12-2026-zendesk-support-all-pods-delayed-or-failed-inb.md",
+        "file_path": "C:\\data\\help_articles\\11538186344602_service-incident-november-12-2026-zendesk-support-all-pods-delayed-or-failed-inb.md",
+        "article_id": "11538186344602",
+        "title": "Service Incident - November 12, 2026 - Zendesk Support | All Pods - Delayed or failed inbound and outbound email through Microsoft Exchange Connector",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11538186344602-Service-Incident-November-12-2026-Zendesk-Support-All-Pods-Delayed-or-failed-inbound-and-outbound-email-through-Microsoft-Exchange-Connector",
+        "updated_at": "2026-11-19T21:18:53Z",
+        "sections": [
+            "Summary",
+            "Timeline",
+            "Root Cause Analysis",
+            "Resolution",
+            "Remediation Items",
+            "FOR MORE INFORMATION"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11538309180954_service-incident-october-22-2026-support-pod-27-support-search-errors-in-pod-27.md",
+        "file_path": "C:\\data\\help_articles\\11538309180954_service-incident-october-22-2026-support-pod-27-support-search-errors-in-pod-27.md",
+        "article_id": "11538309180954",
+        "title": "Service Incident - October 22, 2026 - Support | Pod 27 - Support Search errors in Pod 27",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11538309180954-Service-Incident-October-22-2026-Support-Pod-27-Support-Search-errors-in-Pod-27",
+        "updated_at": "2026-11-23T17:05:39Z",
+        "sections": [
+            "Summary",
+            "Timeline",
+            "Root Cause Analysis",
+            "Resolution",
+            "Remediation Items",
+            "FOR MORE INFORMATION"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11538524760474_service-incident-october-29-2026-multiple-products-pod26-multiple-products-acces.md",
+        "file_path": "C:\\data\\help_articles\\11538524760474_service-incident-october-29-2026-multiple-products-pod26-multiple-products-acces.md",
+        "article_id": "11538524760474",
+        "title": "Service Incident - October 29, 2026 - [Multiple Products] | Pod26 Multiple Products access issues in Pod26",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11538524760474-Service-Incident-October-29-2026-Multiple-Products-Pod26-Multiple-Products-access-issues-in-Pod26",
+        "updated_at": "2026-11-23T17:05:39Z",
+        "sections": [
+            "Summary",
+            "Root Cause Analysis",
+            "Resolution",
+            "Remediation Items",
+            "FOR MORE INFORMATION"
+        ],
+        "chunk_count": 5
+    },
+    {
+        "file_name": "11538854197146_scheduled-maintenance-december-7-2026-all-pods-analytics-explore-database-mainte.md",
+        "file_path": "C:\\data\\help_articles\\11538854197146_scheduled-maintenance-december-7-2026-all-pods-analytics-explore-database-mainte.md",
+        "article_id": "11538854197146",
+        "title": "Scheduled Maintenance - December 7, 2026 | All Pods - Analytics (Explore) - Database Maintenance",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11538854197146-Scheduled-Maintenance-December-7-2026-All-Pods-Analytics-Explore-Database-Maintenance",
+        "updated_at": "2026-11-28T13:41:13Z",
+        "sections": [
+            "Introduction"
+        ],
+        "chunk_count": 1
+    },
+    {
+        "file_name": "11540153424282_my-ai-agent-triggers-two-use-cases-for-a-single-message.md",
+        "file_path": "C:\\data\\help_articles\\11540153424282_my-ai-agent-triggers-two-use-cases-for-a-single-message.md",
+        "article_id": "11540153424282",
+        "title": "My AI agent triggers two use cases for a single message",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11540153424282-My-AI-agent-triggers-two-use-cases-for-a-single-message",
+        "updated_at": "2026-11-24T16:05:06Z",
+        "sections": [
+            "Issue symptoms",
+            "Root cause",
+            "Resolution steps",
+            "Option 1: Add an instruction to combine responses",
+            "Option 2: Review use cases that only perform a Knowledge search"
+        ],
+        "chunk_count": 5
+    },
+    {
+        "file_name": "11542882654618_service-incident-november-13-2026-zendesk-support-pods-13-and-19-activity-limit-.md",
+        "file_path": "C:\\data\\help_articles\\11542882654618_service-incident-november-13-2026-zendesk-support-pods-13-and-19-activity-limit-.md",
+        "article_id": "11542882654618",
+        "title": "Service Incident - November 13, 2026 - Zendesk Support | Pods 13 and 19 - Activity-limit notifications",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11542882654618-Service-Incident-November-13-2026-Zendesk-Support-Pods-13-and-19-Activity-limit-notifications",
+        "updated_at": "2026-11-20T17:02:37Z",
+        "sections": [
+            "Summary",
+            "Timeline",
+            "Root Cause Analysis",
+            "Resolution",
+            "Remediation Items",
+            "FOR MORE INFORMATION"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11554863524634_release-notes-through-2026-11-20.md",
+        "file_path": "C:\\data\\help_articles\\11554863524634_release-notes-through-2026-11-20.md",
+        "article_id": "11554863524634",
+        "title": "Release notes through 2026-11-20",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11554863524634-Release-notes-through-2026-11-20",
+        "updated_at": "2026-11-24T16:04:52Z",
+        "sections": [
+            "Introduction",
+            "Chat and messaging",
+            "Contact Center",
+            "AI/Copilot",
+            "Products with no updates this week"
+        ],
+        "chunk_count": 5
+    },
+    {
+        "file_name": "11555600953242_service-incident-october-28-2026-forethought-ai-agents-pod-20-dashboard-authenti.md",
+        "file_path": "C:\\data\\help_articles\\11555600953242_service-incident-october-28-2026-forethought-ai-agents-pod-20-dashboard-authenti.md",
+        "article_id": "11555600953242",
+        "title": "Service Incident - October 28, 2026 -  Forethought AI Agents  |  Pod 20  - Dashboard authentication outage",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11555600953242-Service-Incident-October-28-2026-Forethought-AI-Agents-Pod-20-Dashboard-authentication-outage",
+        "updated_at": "2026-11-23T21:00:59Z",
+        "sections": [
+            "Summary",
+            "Timeline",
+            "Root Cause Analysis",
+            "Resolution",
+            "Remediation Items",
+            "FOR MORE INFORMATION"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11560419101466_whats-new-in-zendesk-december-2026.md",
+        "file_path": "C:\\data\\help_articles\\11560419101466_whats-new-in-zendesk-december-2026.md",
+        "article_id": "11560419101466",
+        "title": "What's new in Zendesk: December 2026",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11560419101466-What-s-new-in-Zendesk-December-2026",
+        "updated_at": "2026-12-04T16:01:00Z",
+        "sections": [
+            "Introduction",
+            "Support",
+            "Admin Center",
+            "AI agents",
+            "Accounts and billing",
+            "Copilot",
+            "Objects and business rules",
+            "Security",
+            "People",
+            "Knowledge",
+            "Messaging",
+            "Contact Center",
+            "Employee Services",
+            "Analytics",
+            "Workforce management",
+            "Quality assurance",
+            "Apps and integrations"
+        ],
+        "chunk_count": 17
+    },
+    {
+        "file_name": "11563998947866_announcing-the-agentic-analytics-api-beta.md",
+        "file_path": "C:\\data\\help_articles\\11563998947866_announcing-the-agentic-analytics-api-beta.md",
+        "article_id": "11563998947866",
+        "title": "Announcing the Agentic Analytics API beta",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11563998947866-Announcing-the-Agentic-Analytics-API-beta",
+        "updated_at": "2026-12-02T17:01:23Z",
+        "sections": [
+            "Introduction",
+            "What is changing?",
+            "Why is Zendesk making this change?",
+            "What do I need to do?"
+        ],
+        "chunk_count": 4
+    },
+    {
+        "file_name": "11564046182682_switching-between-explore-and-agentic-analytics.md",
+        "file_path": "C:\\data\\help_articles\\11564046182682_switching-between-explore-and-agentic-analytics.md",
+        "article_id": "11564046182682",
+        "title": "Switching between Explore and agentic analytics",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11564046182682-Switching-between-Explore-and-agentic-analytics",
+        "updated_at": "2026-12-01T19:13:34Z",
+        "sections": [
+            "Introduction",
+            "Opening analytics",
+            "Switching from analyst copilot to Explore",
+            "Switching from Explore to analyst copilot",
+            "Article Q&A"
+        ],
+        "chunk_count": 5
+    },
+    {
+        "file_name": "11571437744794_creating-and-managing-combined-workstreams.md",
+        "file_path": "C:\\data\\help_articles\\11571437744794_creating-and-managing-combined-workstreams.md",
+        "article_id": "11571437744794",
+        "title": "Creating and managing combined workstreams",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11571437744794-Creating-and-managing-combined-workstreams",
+        "updated_at": "2026-12-08T16:06:57Z",
+        "sections": [
+            "Introduction",
+            "Creating combined workstreams",
+            "Using strict mode for combined workstream agent assignment",
+            "Activating combined workstreams",
+            "Article Q&A"
+        ],
+        "chunk_count": 5
+    },
+    {
+        "file_name": "11581922153498_release-notes-through-2026-11-27.md",
+        "file_path": "C:\\data\\help_articles\\11581922153498_release-notes-through-2026-11-27.md",
+        "article_id": "11581922153498",
+        "title": "Release notes through 2026-11-27",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11581922153498-Release-notes-through-2026-11-27",
+        "updated_at": "2026-12-02T17:01:20Z",
+        "sections": [
+            "Introduction",
+            "AI/Copilot",
+            "Knowledge",
+            "Talk",
+            "Contact Center",
+            "Products with no updates this week"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11594115795354_setting-up-voice-ai-agents-in-contact-center.md",
+        "file_path": "C:\\data\\help_articles\\11594115795354_setting-up-voice-ai-agents-in-contact-center.md",
+        "article_id": "11594115795354",
+        "title": "Setting up voice AI agents in Contact Center",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11594115795354-Setting-up-voice-AI-agents-in-Contact-Center",
+        "updated_at": "2026-12-10T04:17:00Z",
+        "sections": [
+            "Introduction",
+            "Preparing for setup",
+            "Connecting Amazon Connect to AI agents",
+            "Adding the AI agent module to a contact flow",
+            "Mapping phone numbers and activating the AI agent",
+            "Article Q&A"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11598753220762_i-cant-see-an-option-in-admin-center-or-zendesk.md",
+        "file_path": "C:\\data\\help_articles\\11598753220762_i-cant-see-an-option-in-admin-center-or-zendesk.md",
+        "article_id": "11598753220762",
+        "title": "I can't see an option in Admin Center or Zendesk",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11598753220762-I-can-t-see-an-option-in-Admin-Center-or-Zendesk",
+        "updated_at": "2026-12-08T16:04:01Z",
+        "sections": [
+            "Issue symptoms",
+            "Root cause",
+            "Resolution steps"
+        ],
+        "chunk_count": 3
+    },
+    {
+        "file_name": "11616818059802_zendesk-contact-center-amazon-connect-number-porting-process.md",
+        "file_path": "C:\\data\\help_articles\\11616818059802_zendesk-contact-center-amazon-connect-number-porting-process.md",
+        "article_id": "11616818059802",
+        "title": "Zendesk Contact Center (Amazon Connect) Number Porting Process",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11616818059802-Zendesk-Contact-Center-Amazon-Connect-Number-Porting-Process",
+        "updated_at": "2026-12-09T05:48:49Z",
+        "sections": [
+            "Introduction",
+            "Portability verification (5 business days)",
+            "Document validation",
+            "Mutually agreed date scheduling",
+            "Pre-port configuration (3-4 days before)",
+            "Port completion day",
+            "Keep your support case open",
+            "Key terminology",
+            "The porting workflow",
+            "Step 1: Create an AWS Support case",
+            "Step 2: Provide required information in your support case",
+            "Required for all porting requests",
+            "Country-specific requirements",
+            "Step 3: Complete the Letter of Authorization (LOA)",
+            "Important LOA guidelines",
+            "Common LOA rejection reasons",
+            "Step 4: Upload documents securely",
+            "Timeline",
+            "Required information for your gaining carrier",
+            "Get help with port-outs"
+        ],
+        "chunk_count": 20
+    },
+    {
+        "file_name": "11617708568346_can-i-update-the-from-email-address-in-support.md",
+        "file_path": "C:\\data\\help_articles\\11617708568346_can-i-update-the-from-email-address-in-support.md",
+        "article_id": "11617708568346",
+        "title": "Can I update the \"From\" email address in Support?",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11617708568346-Can-I-update-the-From-email-address-in-Support",
+        "updated_at": "2026-12-08T16:04:21Z",
+        "sections": [
+            "Question",
+            "Answer"
+        ],
+        "chunk_count": 2
+    },
+    {
+        "file_name": "11618207881498_release-notes-through-2026-12-04.md",
+        "file_path": "C:\\data\\help_articles\\11618207881498_release-notes-through-2026-12-04.md",
+        "article_id": "11618207881498",
+        "title": "Release notes through 2026-12-04",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11618207881498-Release-notes-through-2026-12-04",
+        "updated_at": "2026-12-08T16:05:17Z",
+        "sections": [
+            "Introduction",
+            "Knowledge",
+            "AI Agents",
+            "AI/Copilot",
+            "Talk",
+            "Contact Center",
+            "Admin Center",
+            "App Marketplace",
+            "Products with no updates this week"
+        ],
+        "chunk_count": 9
+    },
+    {
+        "file_name": "11623968736666_manually-testing-an-ai-agent.md",
+        "file_path": "C:\\data\\help_articles\\11623968736666_manually-testing-an-ai-agent.md",
+        "article_id": "11623968736666",
+        "title": "Manually testing an AI agent",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11623968736666-Manually-testing-an-AI-agent",
+        "updated_at": "2026-12-09T16:03:49Z",
+        "sections": [
+            "Introduction",
+            "About manual testing",
+            "Testing a messaging AI agent",
+            "Testing an email AI agent",
+            "Testing a voice AI agent",
+            "Article Q&A"
+        ],
+        "chunk_count": 6
+    },
+    {
+        "file_name": "11624390026650_customer-replies-arent-showing-in-real-time.md",
+        "file_path": "C:\\data\\help_articles\\11624390026650_customer-replies-arent-showing-in-real-time.md",
+        "article_id": "11624390026650",
+        "title": "Customer replies aren’t showing in real time",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11624390026650-Customer-replies-aren-t-showing-in-real-time",
+        "updated_at": "2026-12-09T15:42:45Z",
+        "sections": [
+            "Issue symptoms",
+            "Root cause",
+            "Resolution steps"
+        ],
+        "chunk_count": 3
+    },
+    {
+        "file_name": "11625106603034_integrating-other-platforms-with-ai-agents.md",
+        "file_path": "C:\\data\\help_articles\\11625106603034_integrating-other-platforms-with-ai-agents.md",
+        "article_id": "11625106603034",
+        "title": "Integrating other platforms with AI agents",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11625106603034-Integrating-other-platforms-with-AI-agents",
+        "updated_at": "2026-12-08T19:00:42Z",
+        "sections": [
+            "Introduction"
+        ],
+        "chunk_count": 1
+    },
+    {
+        "file_name": "11625528731802_announcing-procedure-improvement-recommendations-for-ai-agents.md",
+        "file_path": "C:\\data\\help_articles\\11625528731802_announcing-procedure-improvement-recommendations-for-ai-agents.md",
+        "article_id": "11625528731802",
+        "title": "Announcing procedure improvement recommendations for AI agents",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11625528731802-Announcing-procedure-improvement-recommendations-for-AI-agents",
+        "updated_at": "2026-12-10T23:32:34Z",
+        "sections": [
+            "Introduction",
+            "What is changing?",
+            "Why is Zendesk making this change?",
+            "What do I need to do?"
+        ],
+        "chunk_count": 4
+    },
+    {
+        "file_name": "11625538337562_reviewing-procedure-improvement-recommendations-for-ai-agents.md",
+        "file_path": "C:\\data\\help_articles\\11625538337562_reviewing-procedure-improvement-recommendations-for-ai-agents.md",
+        "article_id": "11625538337562",
+        "title": "Reviewing procedure improvement recommendations for AI agents",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11625538337562-Reviewing-procedure-improvement-recommendations-for-AI-agents",
+        "updated_at": "2026-12-10T23:55:35Z",
+        "sections": [
+            "Introduction",
+            "Understanding procedure improvement recommendations",
+            "Finding procedures with recommendations",
+            "Understanding why a change is recommended",
+            "Reviewing recommended changes",
+            "Leaving and resuming a review",
+            "Confirming your review",
+            "Testing and publishing the draft",
+            "Reviewing recommendation activity history",
+            "Restoring an earlier version",
+            "Article Q&A"
+        ],
+        "chunk_count": 11
+    },
+    {
+        "file_name": "11635209725594_can-i-customize-the-text-for-the-button-talk-to-a-human-in-my-ai-agent.md",
+        "file_path": "C:\\data\\help_articles\\11635209725594_can-i-customize-the-text-for-the-button-talk-to-a-human-in-my-ai-agent.md",
+        "article_id": "11635209725594",
+        "title": "Can I customize the text for the button \"Talk to a human\" in my AI agent?",
+        "category": "General",
+        "url": "https://support.zendesk.com/hc/en-us/articles/11635209725594-Can-I-customize-the-text-for-the-button-Talk-to-a-human-in-my-AI-agent",
+        "updated_at": "2026-12-10T14:44:29Z",
+        "sections": [
+            "Question",
+            "Answer"
+        ],
+        "chunk_count": 2
+    }
+]

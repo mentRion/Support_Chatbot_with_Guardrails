@@ -1,0 +1,71 @@
+Here's a prioritized optimization plan based on your actual code — the chat pipeline in  app/api/chat.py → app/services/rag_service.py → vector_store / llm_service → handoff :
+
+1. The LLM call dominates everything (biggest win)
+
+ app/services/llm_service.py:generate_answer()  is almost certainly 80%+ of your latency:
+- It creates a new  ChatOllama  instance on every request and rebuilds the chain. Make the LLM a module-level singleton.
+- Model is  llama3.1:8b  locally via Ollama ( app/config.py ) — CPU inference of an 8B model is slow. Options in order of impact:
+- Switch to a smaller model ( llama3.2:3b ,  qwen2.5:3b/7b  quantized) — your system prompt asks for concise, extractive answers, so you don't need 8B quality.
+- Or move to a hosted fast model ( gpt-4o-mini , Claude Haiku-class) if you're allowed keys — typically 10–20× faster time-to-first-token.
+- No output-length cap: add  num_predict=256–384 . Your answers should be short support replies; uncapped generation is pure wasted time.
+- No  keep_alive  — make sure Ollama keeps the model loaded ( keep_alive="30m"  / warm-up ping on startup) so the first request after idle doesn't pay model-load latency.
+- Stream the response (see §4) — doesn't reduce total time but massively improves perceived speed.
+
+2. Shrink what you feed the model
+
+You have 2,386 chunks from 312 articles, avg 812 chars, p90 1,934 chars. At  retrieval_top_k=5  ( app/config.py ) you're sending ~1,000 tokens average, up to ~2,400+ worst case — all of which the LLM must prefill before generating a token.
+- Drop  retrieval_top_k  5 → 3, and tighten  max_distance  (currently 0.75, quite permissive). Test with your existing tests in  tests/test_rag.py .
+- Dedupe context by article:  rag_service.py  dedupes sources but not context — if 3 of the 5 hits are chunks of the same article, you're sending redundant text. Keep max 1–2 chunks per article.
+- Consider re-chunking to ~400–500 chars (you'd need to re-run  scripts/index_documents.py ). Smaller chunks = less prefill, better retrieval precision.
+- Use MMR ( max_marginal_relevance ) instead of plain similarity in  search_with_scores()  to avoid near-duplicate chunks. Skip a cross-encoder reranker for now — it adds latency back.
+
+3. Stop doing database work on the request path
+
+ app/services/handoff.py  calls  init_handoff_db()  — two  CREATE TABLE IF NOT EXISTS  statements + commit — on every  create_handoff() ,  record_conversation() ,  list_handoffs() , and  get_analytics()  call. And  app/api/chat.py  calls  record_conversation()  before returning the answer, so the user waits for a SQLite write that they don't care about.
+- Remove per-call  init_handoff_db()  (startup already does it via  initialize_database() ).
+- Move  record_conversation()  to a FastAPI  BackgroundTasks  task so it runs after the response is sent.
+- Open SQLite with WAL mode if you get concurrent writes later.
+
+This is small vs. the LLM, but it's free speed.
+
+4. Make it stream, and fix the frontend's rerun
+
+-  POST /api/chat  is a synchronous endpoint returning the full answer; the Streamlit frontend shows a spinner for the entire wait, then calls  st.rerun() , which re-runs the whole script and re-renders all history. Streamlit re-rendering a long history on every message gets slower as conversations grow.
+- Convert to streaming (SSE or chunked response from FastAPI,  st.write_stream  in Streamlit) so users see the first tokens in ~1s instead of staring at a spinner for 10s.
+- If you stay on Streamlit, drop the final  st.rerun()  and use  st.chat_message  fragments to append without re-rendering everything.
+
+5. Cache — support questions repeat constantly
+
+- Exact/normalized-question cache: password resets, billing, etc. repeat verbatim. An in-memory LRU keyed by normalized question would make repeat questions near-instant and skip embedding + LLM entirely.
+- Semantic cache (next step): cache the query embedding + answer; if a new question's embedding is >0.95 cosine to a cached one, return the cached answer. Reuses your existing  all-MiniLM-L6-v2  embeddings, so it's cheap to add.
+- Cache  search_with_scores()  results likewise if exact caching isn't enough.
+
+6. Warm up embeddings at startup
+
+ HuggingFaceEmbeddings  is already a module-level singleton in  app/services/vector_store.py  (good), but the first query pays model load + tokenization warm-up. Fire one dummy embedding + one dummy search in the FastAPI startup handler so the first real user doesn't eat it. The existing early exits in  rag_service.py  (input guard, human-request detection, low-confidence handoff before calling the LLM) are already good — keep them, they're your cheapest paths.
+
+7. Async / concurrency (only if you have real traffic)
+
+Currently everything is blocking: embedding → Chroma → Ollama → DB, serially, in a sync endpoint. If you need throughput (not just single-user latency):
+- Make the endpoint and LLM call async ( ChatOllama  has async/streaming variants), so concurrent users don't queue behind each other.
+- Multiple uvicorn/FastAPI workers help, but note each worker loads its own embedding model + Chroma copy — watch RAM. Ollama itself is shared, so set  OLLAMA_NUM_PARALLEL  appropriately.
+
+Suggested order
+
+┌─────┬─────────────────────────────────────────────────────────┬──────────────┬───────────────────────────┐
+│ #   │ Change                                                  │ Effort       │ Expected impact           │
+├─────┼─────────────────────────────────────────────────────────┼──────────────┼───────────────────────────┤
+│ 1   │ Singleton LLM + num_predict cap + keep_alive            │ 30 min       │ High                      │
+│ 2   │ top_k 5→3, per-article context dedupe                   │ 1 hour       │ High (faster prefill)     │
+│ 3   │ Remove per-call DB init, background record_conversation │ 30 min       │ Small but free            │
+│ 4   │ Smaller/faster model, or hosted model                   │ 1 hour–1 day │ Highest                   │
+│ 5   │ Streaming end-to-end                                    │ Half day     │ High perceived speed      │
+│ 6   │ Question/semantic cache                                 │ Half day     │ High for repeat questions │
+│ 7   │ Startup warm-up for embeddings/LLM                      │ 15 min       │ Fixes slow first request  │
+└─────┴─────────────────────────────────────────────────────────┴──────────────┴───────────────────────────┘
+
+One caveat: I haven't measured your stage-by-stage timings —  record_conversation  only stores total duration. Before/after each change, log  perf_counter()  deltas around embedding, retrieval, LLM, and DB in  rag_service.py ; that breakdown (visible in your existing  /admin/analytics  average) will confirm where your time actually goes on your machine, especially CPU vs GPU Ollama.
+
+Note also:  .env.example  documents settings ( LLM_PROVIDER ,  TOP_K ,  SIMILARITY_THRESHOLD …) that  app/config.py  doesn't actually read — worth aligning so the knobs above are tunable via env without code edits.
+
+Want me to implement the quick wins (1–3 + 7)?

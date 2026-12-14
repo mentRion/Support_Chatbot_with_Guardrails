@@ -1,0 +1,91 @@
+# Budgets and alerts
+
+In this article
+
+# Budgets and alerts
+
+Budgets help you track and control spending on different products.
+
+Copy markdown
+
+Copy markdownUse with any LLM[View as Markdown (opens in new tab)Open page in another tab](/api/article/body?pathname=/en/billing/concepts/budgets-and-alerts)[Ask Copilot (opens in new tab)Open directly in Copilot Chat](https://github.com/copilot?prompt=I%20need%20help%20with%20this%20GitHub%20Docs%20page%3A%20https%3A%2F%2Fdocs.github.com%2Fen%2Fbilling%2Fconcepts%2Fbudgets-and-alerts.md)
+
+## In this article
+
+Budgets and alerts allow you to track spending on metered products for your enterprise, organizations, cost centers (enterprise only), users, and repositories. Budgets and alerts are not available for pre-paid volume licenses.
+
+By setting a monthly budget, you can monitor your spending and receive notifications by email when your spending exceeds certain preset percentages of your budget threshold. This can help you stay within your budget and avoid overspending.
+
+## [Stopping usage](#stopping-usage)
+
+For most license-based products such as GitHub Copilot, GitHub Team, and GitHub Enterprise, setting a budget does not prevent usage over the budget amount but does provide alerts. GitHub Advanced Security SKUs are an exception to this, as they can be set to stop usage when the budget amount is reached. See [GitHub Advanced Security license billing](/en/billing/concepts/product-billing/github-advanced-security#hard-budgets-for-github-advanced-security-skus).
+
+For metered products such as GitHub Actions, Copilot AI credits, or cloud sandboxes, you can set budgets to prevent usage once the budget threshold is reached.
+
+The bundled AI credits budget controls metered spending across all AI-credit SKUs. You can also create a SKU-level budget for **Code Security AI Credits** to control spending on AI Scan and agentic autofix.
+
+When no Code Security AI Credits quota remains because of a hard budget, AI Scan cannot produce findings and agentic autofix cannot start a session. Usage resumes when the limiting budget is increased or a new billing cycle begins.
+
+Hard budgets for Code Security AI Credits limit AI feature usage, not enablement. Reaching a budget limit does not prevent administrators from enabling AI Scan or agentic autofix.
+
+By contrast, a hard budget for active-committer licenses prevents enabling Code Security or Secret Protection on additional repositories. It does not disable these products in repositories where they are already enabled.
+
+## [Types and scopes](#types-and-scopes)
+
+Each budget has a type and a scope that define which paid use contributes to spending against the budget.
+
+- **Type**: Defines which metered product or SKU is measured.
+- **Scope**: Defines whether the budget applies to the whole account, or to a subset of repositories, organizations, cost centers (enterprise only), or users. User-scoped budgets are currently only supported for Copilot AI credits, and have three scopes:
+
+  - **Universal**: applies to all licensed users by default
+  - **Cost center user-level**: applies to every user in a cost center
+  - **Individual**: overrides the above for specific users, and can be given an optional expiration date so a temporary override is removed automatically
+
+For Copilot, cost centers can also have included usage controls, which cap how much of the shared AI credits pool a cost center can use before metered usage begins. This is a separate control from the budgets and the included usage alerts described below. See [Budgets for usage-based billing](/en/copilot/concepts/billing-and-usage/organizations-and-enterprises/budgets#included-usage-controls-for-cost-centers).
+
+## [Roles and access for budgets](#roles-and-access-for-budgets)
+
+Enterprise owners and billing managers can create and edit enterprise and cost center budgets, and they receive budget alerts by default. Organization owners can set budgets for their own organization, and personal account owners can set budgets for their own account. Each of these roles can view usage for the scopes they manage.
+
+## [Budget alerts](#budget-alerts)
+
+You can enable alerts for budgets to be notified when usage reaches 75%, 90%, and 100% of the budget amount. Alerts are shown in the GitHub UI and sent by email. By default, alerts go to account owners and billing managers, and you can add additional recipients as needed. Budget alerts are available for budgets scoped to your enterprise, a cost center, an organization, or a repository.
+
+Note
+
+Alerting for user-level budgets is not consistently available in all scenarios. Don't rely on user-level budget alerts as your only signal, also monitor usage at the cost center or enterprise level.
+
+## [Included usage alerts](#included-usage-alerts)
+
+In addition to budget alerts, GitHub can send email notifications when the included usage for your plan reaches 90% and 100% during a billing period. This helps you stay ahead of unexpected overage charges or workflow disruptions before you exceed your free allowance.
+
+Included usage alerts are available for the following metered products:
+
+- GitHub Actions minutes
+- GitHub Actions storage
+- GitHub Packages bandwidth
+- GitHub Packages storage
+- Git Large File Storage bandwidth
+- Git Large File Storage storage
+- GitHub Codespaces core hours
+- GitHub Codespaces storage
+
+Each email identifies the account, the product, the approximate usage compared to the included allowance, and the current billing period. The email also includes a direct link to your budgets page for further monitoring.
+
+Enterprise owners, organization owners, personal account owners, and billing managers can opt in or out of these notifications from the **Included usage alerts** control on the "Budgets and alerts" page. For more information, see [Setting up budgets to control spending on metered products](/en/billing/how-tos/set-up-budgets#managing-included-usage-alerts).
+
+Note
+
+Included usage alerts are different from budget threshold alerts. Budget threshold alerts notify you when *spending* reaches a percentage of a dollar budget you have set. Included usage alerts notify you when your plan's *free usage allowance* is approaching depletion, regardless of whether you have set a budget.
+
+## [Your first billing cycle after creating a budget](#your-first-billing-cycle-after-creating-a-budget)
+
+When you first create a budget, be aware that the budget applies only to metered usage from the date of its creation onwards. Any use made before you created the budget is not included in the calculations. This means that you may exceed your budget in the first billing cycle after you create your budget, even if you select the option stop usage when the limit is reached.
+
+## [Budget limitation](#budget-limitation)
+
+The maximum number of budgets per account is 40,000.
+
+## [Set up a budget](#set-up-a-budget)
+
+To get started with budgets, see [Setting up budgets to control spending on metered products](/en/billing/how-tos/set-up-budgets).

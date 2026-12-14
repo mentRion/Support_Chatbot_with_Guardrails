@@ -1,0 +1,335 @@
+[
+  {
+    "article_id": "KB-001",
+    "title": "Customer accounts",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/customers/customer-accounts",
+    "updated_at": "",
+    "file_path": "data/help_articles/customer-accounts.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-002",
+    "title": "Setting up and managing customer accounts",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/customers/customer-accounts/manage",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage.md",
+    "section": [
+      "On this page",
+      "Manage customer accounts sign-in links",
+      "Configuring apps and branding for customer accounts",
+      "Activating additional settings for customer accounts",
+      "Activate saved payment methods",
+      "B2B customer accounts",
+      "Deactivating a customer account"
+    ]
+  },
+  {
+    "article_id": "KB-003",
+    "title": "Changing your primary email address",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/changing-your-primary-email-address",
+    "updated_at": "",
+    "file_path": "data/help_articles/changing-your-primary-email-address.md",
+    "section": [
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-005",
+    "title": "Updating your GitHub access credentials",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/updating-your-github-access-credentials",
+    "updated_at": "",
+    "file_path": "data/help_articles/updating-your-github-access-credentials.md",
+    "section": [
+      "In this article",
+      "[Requesting a new password](#requesting-a-new-password)",
+      "[Changing an existing password](#changing-an-existing-password)",
+      "[Updating your access tokens](#updating-your-access-tokens)",
+      "[Updating your SSH keys](#updating-your-ssh-keys)",
+      "[Resetting API tokens](#resetting-api-tokens)",
+      "[Preventing unauthorized access](#preventing-unauthorized-access)"
+    ]
+  },
+  {
+    "article_id": "KB-006",
+    "title": "Logging in to a Shopify account",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/logging-in/password-recovery",
+    "updated_at": "",
+    "file_path": "data/help_articles/password-recovery.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-007",
+    "title": "Managing Shopify billing",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-billing.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-008",
+    "title": "Managing Shopify bills",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/your-invoice",
+    "updated_at": "",
+    "file_path": "data/help_articles/your-invoice.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-009",
+    "title": "Shopify Payments",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/payments/shopify-payments",
+    "updated_at": "",
+    "file_path": "data/help_articles/shopify-payments.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-010",
+    "title": "Refunding orders",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/orders/refund-cancel-order",
+    "updated_at": "",
+    "file_path": "data/help_articles/refund-cancel-order.md",
+    "section": [
+      "On this page",
+      "Considerations for refunding orders",
+      "Refund an entire order",
+      "Refund part of an order",
+      "Refund shipping for an order",
+      "Allow for over-refunding",
+      "Restock an order",
+      "Limited refund amount after issuing store credit",
+      "Handling chargebacks on partially refunded orders"
+    ]
+  },
+  {
+    "article_id": "KB-011",
+    "title": "Refund privacy practices for customers of businesses using Stripe : Stripe: Help & Support",
+    "category": "General",
+    "url": "https://support.stripe.com/questions/refund-privacy-practices-for-customers-of-businesses-using-stripe",
+    "updated_at": "",
+    "file_path": "data/help_articles/refund-privacy-practices-for-customers-of-businesses-using-stripe.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-013",
+    "title": "Managing Shopify billing",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/update-plan",
+    "updated_at": "",
+    "file_path": "data/help_articles/update-plan.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-014",
+    "title": "Deactivating and reactivating your Shopify store",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/pause-deactivate-store",
+    "updated_at": "",
+    "file_path": "data/help_articles/pause-deactivate-store.md",
+    "section": [
+      "On this page",
+      "Considerations before deactivating your store",
+      "Deactivating your Shopify store during a free trial or promotional pricing period",
+      "Cancel your subscription and deactivate your Shopify store",
+      "Troubleshooting two-step authentication issues during store deactivation",
+      "Reactivate your plan",
+      "Delete your data",
+      "Reactivate your store"
+    ]
+  },
+  {
+    "article_id": "KB-015",
+    "title": "Setting up shipping and order fulfillment",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/shipping/understanding-shipping",
+    "updated_at": "",
+    "file_path": "data/help_articles/understanding-shipping.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-016",
+    "title": "Setting up shipping and order fulfillment",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/shipping/setting-up-and-managing-your-shipping",
+    "updated_at": "",
+    "file_path": "data/help_articles/setting-up-and-managing-your-shipping.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-017",
+    "title": "Managing orders",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders/tracking-orders",
+    "updated_at": "",
+    "file_path": "data/help_articles/tracking-orders.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-018",
+    "title": "Order management and fulfillment",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/orders/manage-returns",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-returns.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-019",
+    "title": "Order management and fulfillment",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/orders/manage-returns/create-return",
+    "updated_at": "",
+    "file_path": "data/help_articles/create-return.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-020",
+    "title": "Rate limits for the REST API",
+    "category": "General",
+    "url": "https://docs.github.com/en/rest/using-the-rest-api/rate-limits-for-the-rest-api",
+    "updated_at": "",
+    "file_path": "data/help_articles/rate-limits-for-the-rest-api.md",
+    "section": [
+      "In this article",
+      "[About primary rate limits](#about-primary-rate-limits)",
+      "[About secondary rate limits](#about-secondary-rate-limits)",
+      "[Checking the status of your rate limit](#checking-the-status-of-your-rate-limit)",
+      "[Exceeding the rate limit](#exceeding-the-rate-limit)",
+      "[Staying under the rate limit](#staying-under-the-rate-limit)",
+      "[Getting a higher rate limit](#getting-a-higher-rate-limit)"
+    ]
+  },
+  {
+    "article_id": "KB-021",
+    "title": "Handling failed webhook deliveries",
+    "category": "General",
+    "url": "https://docs.github.com/en/webhooks/using-webhooks/handling-failed-webhook-deliveries",
+    "updated_at": "",
+    "file_path": "data/help_articles/handling-failed-webhook-deliveries.md",
+    "section": [
+      "[About webhook delivery failures](#about-webhook-delivery-failures)",
+      "[Handling delivery failures](#handling-delivery-failures)"
+    ]
+  },
+  {
+    "article_id": "KB-022",
+    "title": "Logging in to a Shopify account",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/logging-in/troubleshoot-login",
+    "updated_at": "",
+    "file_path": "data/help_articles/troubleshoot-login.md",
+    "section": []
+  },
+  {
+    "article_id": "KB-023",
+    "title": "Configuring two-factor authentication",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication",
+    "updated_at": "",
+    "file_path": "data/help_articles/configuring-two-factor-authentication.md",
+    "section": [
+      "In this article",
+      "[Configuring two-factor authentication using a TOTP app](#configuring-two-factor-authentication-using-a-totp-app)",
+      "[Configuring two-factor authentication using text messages](#configuring-two-factor-authentication-using-text-messages)",
+      "[Configuring two-factor authentication using a passkey](#configuring-two-factor-authentication-using-a-passkey)",
+      "[Configuring two-factor authentication using a security key](#configuring-two-factor-authentication-using-a-security-key)",
+      "[Configuring two-factor authentication using GitHub Mobile](#configuring-two-factor-authentication-using-github-mobile)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-024",
+    "title": "Recovering your account if you lose your 2FA credentials",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials",
+    "updated_at": "",
+    "file_path": "data/help_articles/recovering-your-account-if-you-lose-your-2fa-credentials.md",
+    "section": [
+      "In this article",
+      "[Using a two-factor authentication recovery code](#using-a-two-factor-authentication-recovery-code)",
+      "[Authenticating with a passkey](#authenticating-with-a-passkey)",
+      "[Authenticating with a security key](#authenticating-with-a-security-key)",
+      "[Authenticating with a fallback number](#authenticating-with-a-fallback-number)",
+      "[Authenticating with a verified device, SSH token, or personal access token](#authenticating-with-a-verified-device-ssh-token-or-personal-access-token)",
+      "[Recovering without your password](#recovering-without-your-password)",
+      "[Unlinking your email address](#unlinking-your-email-address)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-025",
+    "title": "Reviewing your authorized OAuth apps",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/reviewing-your-authorized-applications-oauth",
+    "updated_at": "",
+    "file_path": "data/help_articles/reviewing-your-authorized-applications-oauth.md",
+    "section": [
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-026",
+    "title": "Deleting your personal account",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-your-personal-account/deleting-your-personal-account",
+    "updated_at": "",
+    "file_path": "data/help_articles/deleting-your-personal-account.md",
+    "section": [
+      "In this article",
+      "[Back up your account data](#back-up-your-account-data)",
+      "[Deleting your personal account](#deleting-your-personal-account)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-027",
+    "title": "Create rich help content",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/articles/56640-help-center-explained",
+    "updated_at": "",
+    "file_path": "data/help_articles/help-center-explained.md",
+    "section": [
+      "Use articles to power Fin AI Agent and generate AI answers",
+      "Let customers browse articles in the Messenger",
+      "Can customers start a conversation with Fin from a Help Center article page?"
+    ]
+  },
+  {
+    "article_id": "KB-028",
+    "title": "How it works",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/articles/56643-import-public-articles-from-zendesk",
+    "updated_at": "",
+    "file_path": "data/help_articles/import-public-articles-from-zendesk.md",
+    "section": [
+      "Step 1: Generate a Zendesk API token",
+      "Step 2: Connect Zendesk in Intercom",
+      "Step 1: Authenticate Zendesk",
+      "Step 2: Metadata",
+      "Step 3: Target",
+      "Step 4: Review",
+      "How redirect matching works",
+      "Multilingual support",
+      "Reviewing existing redirects"
+    ]
+  },
+  {
+    "article_id": "KB-029",
+    "title": "Shopify Help Center",
+    "category": "General",
+    "url": "https://help.shopify.com/en/questions",
+    "updated_at": "",
+    "file_path": "data/help_articles/questions.md",
+    "section": [
+      "How can we help?",
+      "Browse by topic"
+    ]
+  }
+]

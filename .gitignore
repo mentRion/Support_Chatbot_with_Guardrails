@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+.env
+guardai.db
+chroma_db/*
+!chroma_db/.gitkeep
+data/help_articles/*.jsonl
+.DS_Store
+.idea/
+.vscode/

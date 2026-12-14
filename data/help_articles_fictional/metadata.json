@@ -1,0 +1,317 @@
+[
+  {
+    "article_id": "KB-001",
+    "title": "Creating a New Customer Account",
+    "category": "Account registration and login",
+    "url": "https://help.example.com/account-registration",
+    "updated_at": "2026-12-01",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/account-registration.md"
+  },
+  {
+    "article_id": "KB-002",
+    "title": "Signing In to Your Account",
+    "category": "Account registration and login",
+    "url": "https://help.example.com/login-guide",
+    "updated_at": "2026-12-01",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/login-guide.md"
+  },
+  {
+    "article_id": "KB-003",
+    "title": "Updating Your Account Email Address",
+    "category": "Account registration and login",
+    "url": "https://help.example.com/updating-account-email",
+    "updated_at": "2026-12-02",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/updating-account-email.md"
+  },
+  {
+    "article_id": "KB-004",
+    "title": "Using Single Sign-On (Google and Apple)",
+    "category": "Account registration and login",
+    "url": "https://help.example.com/social-sso-login",
+    "updated_at": "2026-12-02",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/social-sso-login.md"
+  },
+  {
+    "article_id": "KB-005",
+    "title": "Password Reset Guide",
+    "category": "Password reset",
+    "url": "https://help.example.com/password-reset",
+    "updated_at": "2026-12-01",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/password-reset.md"
+  },
+  {
+    "article_id": "KB-006",
+    "title": "Changing Your Current Password",
+    "category": "Password reset",
+    "url": "https://help.example.com/changing-known-password",
+    "updated_at": "2026-12-03",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/changing-known-password.md"
+  },
+  {
+    "article_id": "KB-007",
+    "title": "Fixing Expired Password Reset Links",
+    "category": "Password reset",
+    "url": "https://help.example.com/expired-reset-link",
+    "updated_at": "2026-12-03",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/expired-reset-link.md"
+  },
+  {
+    "article_id": "KB-008",
+    "title": "Accepted Payment Methods",
+    "category": "Billing and payments",
+    "url": "https://help.example.com/accepted-payment-methods",
+    "updated_at": "2026-12-04",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/accepted-payment-methods.md"
+  },
+  {
+    "article_id": "KB-009",
+    "title": "Updating Your Saved Payment Method",
+    "category": "Billing and payments",
+    "url": "https://help.example.com/updating-payment-card",
+    "updated_at": "2026-12-04",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/updating-payment-card.md"
+  },
+  {
+    "article_id": "KB-010",
+    "title": "Downloading Invoices and Receipts",
+    "category": "Billing and payments",
+    "url": "https://help.example.com/downloading-invoices",
+    "updated_at": "2026-12-05",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/downloading-invoices.md"
+  },
+  {
+    "article_id": "KB-011",
+    "title": "Resolving Failed or Declined Payments",
+    "category": "Billing and payments",
+    "url": "https://help.example.com/declined-payment-resolution",
+    "updated_at": "2026-12-05",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/declined-payment-resolution.md"
+  },
+  {
+    "article_id": "KB-012",
+    "title": "Refund Policy and Eligibility",
+    "category": "Refunds and cancellations",
+    "url": "https://help.example.com/refund-policy-eligibility",
+    "updated_at": "2026-12-06",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/refund-policy-eligibility.md"
+  },
+  {
+    "article_id": "KB-013",
+    "title": "Canceling a Recent Order",
+    "category": "Refunds and cancellations",
+    "url": "https://help.example.com/canceling-an-order",
+    "updated_at": "2026-12-06",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/canceling-an-order.md"
+  },
+  {
+    "article_id": "KB-014",
+    "title": "How to Request a Refund",
+    "category": "Refunds and cancellations",
+    "url": "https://help.example.com/requesting-a-refund",
+    "updated_at": "2026-12-06",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/requesting-a-refund.md"
+  },
+  {
+    "article_id": "KB-015",
+    "title": "Upgrading or Downgrading Your Subscription Plan",
+    "category": "Subscription management",
+    "url": "https://help.example.com/upgrading-or-downgrading-plan",
+    "updated_at": "2026-12-07",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/upgrading-or-downgrading-plan.md"
+  },
+  {
+    "article_id": "KB-016",
+    "title": "Canceling Your Subscription",
+    "category": "Subscription management",
+    "url": "https://help.example.com/canceling-subscription",
+    "updated_at": "2026-12-07",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/canceling-subscription.md"
+  },
+  {
+    "article_id": "KB-017",
+    "title": "Pausing Your Membership Temporarily",
+    "category": "Subscription management",
+    "url": "https://help.example.com/pausing-subscription",
+    "updated_at": "2026-12-07",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/pausing-subscription.md"
+  },
+  {
+    "article_id": "KB-018",
+    "title": "Switching Between Monthly and Annual Billing",
+    "category": "Subscription management",
+    "url": "https://help.example.com/annual-vs-monthly-billing",
+    "updated_at": "2026-12-08",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/annual-vs-monthly-billing.md"
+  },
+  {
+    "article_id": "KB-019",
+    "title": "Shipping Rates and Delivery Timelines",
+    "category": "Shipping and delivery",
+    "url": "https://help.example.com/shipping-rates-and-timelines",
+    "updated_at": "2026-12-08",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/shipping-rates-and-timelines.md"
+  },
+  {
+    "article_id": "KB-020",
+    "title": "How to Track Your Shipment",
+    "category": "Shipping and delivery",
+    "url": "https://help.example.com/tracking-your-package",
+    "updated_at": "2026-12-08",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/tracking-your-package.md"
+  },
+  {
+    "article_id": "KB-021",
+    "title": "Reporting a Missing or Delayed Package",
+    "category": "Shipping and delivery",
+    "url": "https://help.example.com/missing-or-delayed-delivery",
+    "updated_at": "2026-12-09",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/missing-or-delayed-delivery.md"
+  },
+  {
+    "article_id": "KB-022",
+    "title": "International Shipping and Customs Duties",
+    "category": "Shipping and delivery",
+    "url": "https://help.example.com/international-shipping-customs",
+    "updated_at": "2026-12-09",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/international-shipping-customs.md"
+  },
+  {
+    "article_id": "KB-023",
+    "title": "How to Start a Return",
+    "category": "Returns and exchanges",
+    "url": "https://help.example.com/starting-a-return",
+    "updated_at": "2026-12-09",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/starting-a-return.md"
+  },
+  {
+    "article_id": "KB-024",
+    "title": "Exchanging an Item for a Different Size or Color",
+    "category": "Returns and exchanges",
+    "url": "https://help.example.com/exchanging-an-item",
+    "updated_at": "2026-12-10",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/exchanging-an-item.md"
+  },
+  {
+    "article_id": "KB-025",
+    "title": "Replacing Damaged or Defective Items",
+    "category": "Returns and exchanges",
+    "url": "https://help.example.com/damaged-or-defective-items",
+    "updated_at": "2026-12-10",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/damaged-or-defective-items.md"
+  },
+  {
+    "article_id": "KB-026",
+    "title": "Fixing Page Loading Issues (Cache and Cookies)",
+    "category": "Troubleshooting",
+    "url": "https://help.example.com/clearing-browser-cache",
+    "updated_at": "2026-12-10",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/clearing-browser-cache.md"
+  },
+  {
+    "article_id": "KB-027",
+    "title": "Troubleshooting Mobile App Crashes or Sync Errors",
+    "category": "Troubleshooting",
+    "url": "https://help.example.com/mobile-app-crashing",
+    "updated_at": "2026-12-10",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/mobile-app-crashing.md"
+  },
+  {
+    "article_id": "KB-028",
+    "title": "Fixing Missing Order and Account Emails",
+    "category": "Troubleshooting",
+    "url": "https://help.example.com/notification-emails-missing",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/notification-emails-missing.md"
+  },
+  {
+    "article_id": "KB-029",
+    "title": "Common Checkout Error Codes Explained",
+    "category": "Troubleshooting",
+    "url": "https://help.example.com/checkout-error-codes",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/checkout-error-codes.md"
+  },
+  {
+    "article_id": "KB-030",
+    "title": "Setting Up Two-Factor Authentication (2FA)",
+    "category": "Privacy and account security",
+    "url": "https://help.example.com/enabling-two-factor-auth",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/enabling-two-factor-auth.md"
+  },
+  {
+    "article_id": "KB-031",
+    "title": "Viewing and Signing Out of Active Devices",
+    "category": "Privacy and account security",
+    "url": "https://help.example.com/managing-active-sessions",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/managing-active-sessions.md"
+  },
+  {
+    "article_id": "KB-032",
+    "title": "Requesting a Data Export or Account Deletion",
+    "category": "Privacy and account security",
+    "url": "https://help.example.com/exporting-or-deleting-data",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/exporting-or-deleting-data.md"
+  },
+  {
+    "article_id": "KB-033",
+    "title": "How to Contact Customer Support",
+    "category": "Contacting support",
+    "url": "https://help.example.com/contacting-customer-support",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/contacting-customer-support.md"
+  },
+  {
+    "article_id": "KB-034",
+    "title": "Checking the Status of an Open Support Ticket",
+    "category": "Contacting support",
+    "url": "https://help.example.com/checking-support-ticket-status",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/checking-support-ticket-status.md"
+  },
+  {
+    "article_id": "KB-035",
+    "title": "Escalating Urgent Billing or Security Issues",
+    "category": "Contacting support",
+    "url": "https://help.example.com/escalating-urgent-issues",
+    "updated_at": "2026-12-11",
+    "source_type": "demo_example",
+    "file_path": "data/help_articles/escalating-urgent-issues.md"
+  }
+]

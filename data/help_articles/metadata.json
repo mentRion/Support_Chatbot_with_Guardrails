@@ -1,0 +1,4099 @@
+[
+  {
+    "article_id": "KB-001",
+    "title": "Cancel LinkedIn Premium subscription",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a545578",
+    "updated_at": "",
+    "file_path": "data/help_articles/a545578.md",
+    "sections": [
+      "Important to know",
+      "Before you begin",
+      "**Choose how you purchased Premium**",
+      "Access the Premium cancellation page",
+      "Important to know",
+      "Here's a tip"
+    ]
+  },
+  {
+    "article_id": "KB-002",
+    "title": "LinkedIn public profile visibility",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a518980",
+    "updated_at": "",
+    "file_path": "data/help_articles/a518980.md",
+    "sections": [
+      "Manage your public profile information",
+      "Important to know"
+    ]
+  },
+  {
+    "article_id": "KB-003",
+    "title": "Apply for jobs on LinkedIn",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a512388",
+    "updated_at": "",
+    "file_path": "data/help_articles/a512388.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-004",
+    "title": "LinkedIn Consumer Solutions Topics",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a597870",
+    "updated_at": "",
+    "file_path": "data/help_articles/a597870.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-005",
+    "title": "Tagged in “Basics”",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/topic/a51",
+    "updated_at": "",
+    "file_path": "data/help_articles/a51.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-006",
+    "title": "Tagged in “Data and Privacy”",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/topic/a65",
+    "updated_at": "",
+    "file_path": "data/help_articles/a65.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-007",
+    "title": "Tagged in “Subscription Billing”",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/topic/a58",
+    "updated_at": "",
+    "file_path": "data/help_articles/a58.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-008",
+    "title": "Tagged in “Your Profile”",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/topic/a64",
+    "updated_at": "",
+    "file_path": "data/help_articles/a64.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-009",
+    "title": "Tagged in “Connections”",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/topic/a151001",
+    "updated_at": "",
+    "file_path": "data/help_articles/a151001.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-010",
+    "title": "Tagged in “Search and Apply for Jobs”",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/topic/a153003",
+    "updated_at": "",
+    "file_path": "data/help_articles/a153003.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-011",
+    "title": "Manage emails from LinkedIn",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a517979",
+    "updated_at": "",
+    "file_path": "data/help_articles/a517979.md",
+    "sections": [
+      "Control the emails you receive from LinkedIn",
+      "Here's a tip"
+    ]
+  },
+  {
+    "article_id": "KB-012",
+    "title": "Visibility of shared posts",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a523141",
+    "updated_at": "",
+    "file_path": "data/help_articles/a523141.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-013",
+    "title": "Visibility and impact of your social activity on the LinkedIn feed",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a523397",
+    "updated_at": "",
+    "file_path": "data/help_articles/a523397.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-014",
+    "title": "Share profile updates",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a529062",
+    "updated_at": "",
+    "file_path": "data/help_articles/a529062.md",
+    "sections": [
+      "See Who’s Viewing Your Profile"
+    ]
+  },
+  {
+    "article_id": "KB-015",
+    "title": "Access country specific employment types",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a549563",
+    "updated_at": "",
+    "file_path": "data/help_articles/a549563.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-016",
+    "title": "Sign in",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/ask",
+    "updated_at": "",
+    "file_path": "data/help_articles/ask.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-017",
+    "title": "LinkedIn refund policy",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a1337140",
+    "updated_at": "",
+    "file_path": "data/help_articles/a1337140.md",
+    "sections": [
+      "Refund Request"
+    ]
+  },
+  {
+    "article_id": "KB-018",
+    "title": "Sign in",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/feature-launcher/urn:li:helpCenterArticle:(545578,LITHOGRAPH)",
+    "updated_at": "",
+    "file_path": "data/help_articles/urn-li-helpcenterarticle-545578-lithograph.md",
+    "sections": [
+      "We’ve emailed a one-time link to your primary email address"
+    ]
+  },
+  {
+    "article_id": "KB-019",
+    "title": "Cancel LinkedIn Premium subscription purchased via Apple App Store",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a563180",
+    "updated_at": "",
+    "file_path": "data/help_articles/a563180.md",
+    "sections": [
+      "Important to know"
+    ]
+  },
+  {
+    "article_id": "KB-020",
+    "title": "Cancel LinkedIn Premium Subscription purchased via Google Play Store",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a569644",
+    "updated_at": "",
+    "file_path": "data/help_articles/a569644.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-021",
+    "title": "Cancel LinkedIn Premium subscription FAQ",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/125589",
+    "updated_at": "",
+    "file_path": "data/help_articles/125589.md",
+    "sections": [
+      "Important to know"
+    ]
+  },
+  {
+    "article_id": "KB-022",
+    "title": "Cancel your LinkedIn Learning for Teams or Sales Navigator Advanced account subscription",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a1370424",
+    "updated_at": "",
+    "file_path": "data/help_articles/a1370424.md",
+    "sections": [
+      "Important to know"
+    ]
+  },
+  {
+    "article_id": "KB-023",
+    "title": "Cancel LinkedIn Premium Company Page",
+    "category": "General",
+    "url": "https://www.linkedin.com/help/linkedin/answer/a6248090",
+    "updated_at": "",
+    "file_path": "data/help_articles/a6248090.md",
+    "sections": [
+      "Who can use this feature?",
+      "Important to know"
+    ]
+  },
+  {
+    "article_id": "KB-024",
+    "title": "Get Creator Tips",
+    "category": "General",
+    "url": "https://support.google.com/youtube/announcements/11909013",
+    "updated_at": "",
+    "file_path": "data/help_articles/11909013.md",
+    "sections": [
+      "Was this helpful?"
+    ]
+  },
+  {
+    "article_id": "KB-025",
+    "title": "Troubleshoot problems playing videos",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257404",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257404.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-026",
+    "title": "Troubleshoot account issues",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/3024171",
+    "updated_at": "",
+    "file_path": "data/help_articles/3024171.md",
+    "sections": [
+      "Sign in or access issues",
+      "Account issues",
+      "Channel issues",
+      "Issues using third-party tools"
+    ]
+  },
+  {
+    "article_id": "KB-027",
+    "title": "Fix upload problems",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/2888603",
+    "updated_at": "",
+    "file_path": "data/help_articles/2888603.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-028",
+    "title": "Get help with the YouTube Partner Program",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9153641",
+    "updated_at": "",
+    "file_path": "data/help_articles/9153641.md",
+    "sections": [
+      "Common issues",
+      "Support options",
+      "Resources for affiliate channels"
+    ]
+  },
+  {
+    "article_id": "KB-029",
+    "title": "Learn about recent updates on YouTube",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/13401449",
+    "updated_at": "",
+    "file_path": "data/help_articles/13401449.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-030",
+    "title": "Get help with YouTube",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/13343244",
+    "updated_at": "",
+    "file_path": "data/help_articles/13343244.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-031",
+    "title": "Find videos to watch",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257408",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257408.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-032",
+    "title": "Change video settings",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257502",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257502.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-033",
+    "title": "Watch videos on different devices",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257096",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257096.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-034",
+    "title": "Comment, subscribe, & connect with creators",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257418",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257418.md",
+    "sections": [
+      "Comment on videos",
+      "Subscribe to channels",
+      "Connect with creators",
+      "Connect to creators with purchases"
+    ]
+  },
+  {
+    "article_id": "KB-035",
+    "title": "Save or share videos & playlists",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257423",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257423.md",
+    "sections": [
+      "Create & manage playlists",
+      "Share videos",
+      "Share playlists",
+      "Use enhanced playlists",
+      "Troubleshoot playlists",
+      "Save videos to watch later"
+    ]
+  },
+  {
+    "article_id": "KB-036",
+    "title": "Purchase & manage movies, TV shows & products on YouTube",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257105",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257105.md",
+    "sections": [
+      "Purchase movies & TV shows",
+      "Watch movies & TV shows",
+      "Get support for movies and TV shows",
+      "Purchase and watch Primetime Channels on YouTube",
+      "Manage Primetime Channels on YouTube",
+      "Buy courses on YouTube",
+      "Buy products on YouTube"
+    ]
+  },
+  {
+    "article_id": "KB-037",
+    "title": "Sign up and manage your account",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9267757",
+    "updated_at": "",
+    "file_path": "data/help_articles/9267757.md",
+    "sections": [
+      "Sign up for an account on YouTube",
+      "Manage your account",
+      "Manage access to YouTube features"
+    ]
+  },
+  {
+    "article_id": "KB-038",
+    "title": "Manage account settings",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257108",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257108.md",
+    "sections": [
+      "Manage basic settings",
+      "Manage settings for your channel",
+      "Manage notifications",
+      "Manage gaming settings",
+      "YouTube Contributors"
+    ]
+  },
+  {
+    "article_id": "KB-039",
+    "title": "Manage privacy settings",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257518",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257518.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-040",
+    "title": "Manage ad settings",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/15848873",
+    "updated_at": "",
+    "file_path": "data/help_articles/15848873.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-041",
+    "title": "Manage accessibility settings",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257112",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257112.md",
+    "sections": [
+      "General accessibility",
+      "Accessibility for visual impairments",
+      "Accessibility for hearing impairments"
+    ]
+  },
+  {
+    "article_id": "KB-042",
+    "title": "YouTube updates",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/13401752",
+    "updated_at": "",
+    "file_path": "data/help_articles/13401752.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-043",
+    "title": "Supervised accounts for kids",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/15279060",
+    "updated_at": "",
+    "file_path": "data/help_articles/15279060.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-044",
+    "title": "Supervised accounts for teens",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/15279671",
+    "updated_at": "",
+    "file_path": "data/help_articles/15279671.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-045",
+    "title": "Join YouTube Premium",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/12155486",
+    "updated_at": "",
+    "file_path": "data/help_articles/12155486.md",
+    "sections": [
+      "Plans",
+      "Additional Information",
+      "Was this helpful?"
+    ]
+  },
+  {
+    "article_id": "KB-046",
+    "title": "YouTube Premium benefits",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/16857255",
+    "updated_at": "",
+    "file_path": "data/help_articles/16857255.md",
+    "sections": [
+      "Learn about your benefits",
+      "Optimize your experience",
+      "Perks & offers"
+    ]
+  },
+  {
+    "article_id": "KB-047",
+    "title": "Manage your Premium membership",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/9257116",
+    "updated_at": "",
+    "file_path": "data/help_articles/9257116.md",
+    "sections": [
+      "Review & update your membership",
+      "Multi-person & student plans"
+    ]
+  },
+  {
+    "article_id": "KB-048",
+    "title": "Manage Premium billing & payments",
+    "category": "General",
+    "url": "https://support.google.com/youtube/topic/16856370",
+    "updated_at": "",
+    "file_path": "data/help_articles/16856370.md",
+    "sections": [
+      "Troubleshoot a YouTube charge",
+      "Billing & charges",
+      "Make a payment",
+      "Pause or cancel"
+    ]
+  },
+  {
+    "article_id": "KB-049",
+    "title": "About authentication to GitHub",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-authentication-to-github",
+    "updated_at": "",
+    "file_path": "data/help_articles/about-authentication-to-github.md",
+    "sections": [
+      "In this article",
+      "[About authentication to GitHub](#about-authentication-to-github)",
+      "[Authenticating in your browser](#authenticating-in-your-browser)",
+      "[Authenticating with GitHub Desktop](#authenticating-with-github-desktop)",
+      "[Authenticating with the API](#authenticating-with-the-api)",
+      "[Authenticating with the command line](#authenticating-with-the-command-line)",
+      "[GitHub's token formats](#githubs-token-formats)"
+    ]
+  },
+  {
+    "article_id": "KB-050",
+    "title": "Creating a strong password",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-strong-password",
+    "updated_at": "",
+    "file_path": "data/help_articles/creating-a-strong-password.md",
+    "sections": [
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-051",
+    "title": "Switching between accounts",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/switching-between-accounts",
+    "updated_at": "",
+    "file_path": "data/help_articles/switching-between-accounts.md",
+    "sections": [
+      "In this article",
+      "[Adding an account to the account switcher](#adding-an-account-to-the-account-switcher)",
+      "[Switching between accounts](#switching-between-accounts)",
+      "[Removing accounts from the account switcher](#removing-accounts-from-the-account-switcher)"
+    ]
+  },
+  {
+    "article_id": "KB-052",
+    "title": "Verifying new devices when signing in",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/verifying-new-devices-when-signing-in",
+    "updated_at": "",
+    "file_path": "data/help_articles/verifying-new-devices-when-signing-in.md",
+    "sections": [
+      "In this article",
+      "[About device verification](#about-device-verification)",
+      "[Verifying your sign-in attempt](#verifying-your-sign-in-attempt)",
+      "[Troubleshooting device verification](#troubleshooting-device-verification)",
+      "[Receiving an unexpected device verification email](#receiving-an-unexpected-device-verification-email)",
+      "[Disabling device verification](#disabling-device-verification)"
+    ]
+  },
+  {
+    "article_id": "KB-053",
+    "title": "Updating your GitHub access credentials",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/updating-your-github-access-credentials",
+    "updated_at": "",
+    "file_path": "data/help_articles/updating-your-github-access-credentials.md",
+    "sections": [
+      "In this article",
+      "[Requesting a new password](#requesting-a-new-password)",
+      "[Changing an existing password](#changing-an-existing-password)",
+      "[Updating your access tokens](#updating-your-access-tokens)",
+      "[Updating your SSH keys](#updating-your-ssh-keys)",
+      "[Resetting API tokens](#resetting-api-tokens)",
+      "[Preventing unauthorized access](#preventing-unauthorized-access)"
+    ]
+  },
+  {
+    "article_id": "KB-054",
+    "title": "Managing your personal access tokens",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-your-personal-access-tokens.md",
+    "sections": [
+      "In this article",
+      "[About personal access tokens](#about-personal-access-tokens)",
+      "[Creating a fine-grained personal access token](#creating-a-fine-grained-personal-access-token)",
+      "[Pre-filling fine-grained personal access token details using URL parameters](#pre-filling-fine-grained-personal-access-token-details-using-url-parameters)",
+      "[Creating a personal access token (classic)](#creating-a-personal-access-token-classic)",
+      "[Deleting a personal access token](#deleting-a-personal-access-token)",
+      "[Using a personal access token on the command line](#using-a-personal-access-token-on-the-command-line)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-055",
+    "title": "Reviewing your SSH keys",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/reviewing-your-ssh-keys",
+    "updated_at": "",
+    "file_path": "data/help_articles/reviewing-your-ssh-keys.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-056",
+    "title": "Reviewing your deploy keys",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/reviewing-your-deploy-keys",
+    "updated_at": "",
+    "file_path": "data/help_articles/reviewing-your-deploy-keys.md",
+    "sections": [
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-057",
+    "title": "Token expiration and revocation",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/token-expiration-and-revocation",
+    "updated_at": "",
+    "file_path": "data/help_articles/token-expiration-and-revocation.md",
+    "sections": [
+      "In this article",
+      "[Token revoked after reaching its expiration date](#token-revoked-after-reaching-its-expiration-date)",
+      "[Token revoked when pushed to a public repository or public gist](#token-revoked-when-pushed-to-a-public-repository-or-public-gist)",
+      "[Token expired due to lack of use](#token-expired-due-to-lack-of-use)",
+      "[Token revoked by the user](#token-revoked-by-the-user)",
+      "[Token revoked by a third party](#token-revoked-by-a-third-party)",
+      "[Token revoked by the OAuth app](#token-revoked-by-the-oauth-app)",
+      "[Token revoked due to excess of tokens for an OAuth app with the same scope](#token-revoked-due-to-excess-of-tokens-for-an-oauth-app-with-the-same-scope)",
+      "[User token expired due to GitHub App configuration](#user-token-expired-due-to-github-app-configuration)",
+      "[Token revoked by enterprise owners](#token-revoked-by-enterprise-owners)"
+    ]
+  },
+  {
+    "article_id": "KB-058",
+    "title": "Revoking your credentials",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/revoking-your-credentials",
+    "updated_at": "",
+    "file_path": "data/help_articles/revoking-your-credentials.md",
+    "sections": [
+      "In this article",
+      "[Understanding the impact](#understanding-the-impact)",
+      "[Revoking all SSO authorizations](#revoking-all-sso-authorizations)",
+      "[Deleting all keys and tokens](#deleting-all-keys-and-tokens)",
+      "[After revoking or deleting credentials](#after-revoking-or-deleting-credentials)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-059",
+    "title": "Reviewing your security log",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/reviewing-your-security-log",
+    "updated_at": "",
+    "file_path": "data/help_articles/reviewing-your-security-log.md",
+    "sections": [
+      "In this article",
+      "[Accessing your security log](#accessing-your-security-log)",
+      "[Searching your security log](#searching-your-security-log)",
+      "[Exporting your security log](#exporting-your-security-log)"
+    ]
+  },
+  {
+    "article_id": "KB-060",
+    "title": "Security log events",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/security-log-events",
+    "updated_at": "",
+    "file_path": "data/help_articles/security-log-events.md",
+    "sections": [
+      "In this article",
+      "[About security log events](#about-security-log-events)",
+      "[Audit log events](#audit-log-events)"
+    ]
+  },
+  {
+    "article_id": "KB-061",
+    "title": "Removing sensitive data from a repository",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository",
+    "updated_at": "",
+    "file_path": "data/help_articles/removing-sensitive-data-from-a-repository.md",
+    "sections": [
+      "In this article",
+      "[About removing sensitive data from a repository](#about-removing-sensitive-data-from-a-repository)",
+      "[Side effects of rewriting history](#side-effects-of-rewriting-history)",
+      "[About sensitive data exposure](#about-sensitive-data-exposure)",
+      "[Purging a file from your local repository's history using git-filter-repo](#purging-a-file-from-your-local-repositorys-history-using-git-filter-repo)",
+      "[Fully removing the data from GitHub](#fully-removing-the-data-from-github)",
+      "[Avoiding accidental commits in the future](#avoiding-accidental-commits-in-the-future)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-062",
+    "title": "About anonymized URLs",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-anonymized-urls",
+    "updated_at": "",
+    "file_path": "data/help_articles/about-anonymized-urls.md",
+    "sections": [
+      "In this article",
+      "[Removing GitHub-hosted attachments](#removing-github-hosted-attachments)",
+      "[Troubleshooting issues with Camo](#troubleshooting-issues-with-camo)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-063",
+    "title": "About GitHub's IP addresses",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/about-githubs-ip-addresses",
+    "updated_at": "",
+    "file_path": "data/help_articles/about-githubs-ip-addresses.md",
+    "sections": [
+      "In this article",
+      "[GitHub Actions runner IP addresses and third-party IP reputation services](#github-actions-runner-ip-addresses-and-third-party-ip-reputation-services)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-064",
+    "title": "GitHub's SSH key fingerprints",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints",
+    "updated_at": "",
+    "file_path": "data/help_articles/githubs-ssh-key-fingerprints.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-065",
+    "title": "Sudo mode",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/sudo-mode",
+    "updated_at": "",
+    "file_path": "data/help_articles/sudo-mode.md",
+    "sections": [
+      "In this article",
+      "[About sudo mode](#about-sudo-mode)",
+      "[Confirming access for sudo mode](#confirming-access-for-sudo-mode)"
+    ]
+  },
+  {
+    "article_id": "KB-066",
+    "title": "Preventing unauthorized access",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/preventing-unauthorized-access",
+    "updated_at": "",
+    "file_path": "data/help_articles/preventing-unauthorized-access.md",
+    "sections": [
+      "[Troubleshooting](#troubleshooting)"
+    ]
+  },
+  {
+    "article_id": "KB-067",
+    "title": "Viewing and managing your sessions",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/viewing-and-managing-your-sessions",
+    "updated_at": "",
+    "file_path": "data/help_articles/viewing-and-managing-your-sessions.md",
+    "sections": [
+      "[Further information](#further-information)"
+    ]
+  },
+  {
+    "article_id": "KB-068",
+    "title": "About two-factor authentication",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-two-factor-authentication",
+    "updated_at": "",
+    "file_path": "data/help_articles/about-two-factor-authentication.md",
+    "sections": [
+      "In this article",
+      "[Two-factor authentication recovery codes](#two-factor-authentication-recovery-codes)",
+      "[Requiring two-factor authentication in your organization](#requiring-two-factor-authentication-in-your-organization)"
+    ]
+  },
+  {
+    "article_id": "KB-069",
+    "title": "About mandatory two-factor authentication",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/about-mandatory-two-factor-authentication",
+    "updated_at": "",
+    "file_path": "data/help_articles/about-mandatory-two-factor-authentication.md",
+    "sections": [
+      "In this article",
+      "[About eligibility for mandatory 2FA](#about-eligibility-for-mandatory-2fa)",
+      "[About failure to enable mandatory 2FA](#about-failure-to-enable-mandatory-2fa)",
+      "[About required 2FA methods](#about-required-2fa-methods)",
+      "[About your privacy with mandatory 2FA](#about-your-privacy-with-mandatory-2fa)"
+    ]
+  },
+  {
+    "article_id": "KB-070",
+    "title": "Configuring two-factor authentication",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication",
+    "updated_at": "",
+    "file_path": "data/help_articles/configuring-two-factor-authentication.md",
+    "sections": [
+      "In this article",
+      "[Configuring two-factor authentication using a TOTP app](#configuring-two-factor-authentication-using-a-totp-app)",
+      "[Configuring two-factor authentication using text messages](#configuring-two-factor-authentication-using-text-messages)",
+      "[Configuring two-factor authentication using a passkey](#configuring-two-factor-authentication-using-a-passkey)",
+      "[Configuring two-factor authentication using a security key](#configuring-two-factor-authentication-using-a-security-key)",
+      "[Configuring two-factor authentication using GitHub Mobile](#configuring-two-factor-authentication-using-github-mobile)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-071",
+    "title": "Configuring two-factor authentication recovery methods",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-recovery-methods",
+    "updated_at": "",
+    "file_path": "data/help_articles/configuring-two-factor-authentication-recovery-methods.md",
+    "sections": [
+      "In this article",
+      "[About the recovery codes file](#about-the-recovery-codes-file)",
+      "[SSH keys](#ssh-keys)",
+      "[Personal access tokens](#personal-access-tokens)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-072",
+    "title": "Accessing GitHub using two-factor authentication",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/accessing-github-using-two-factor-authentication",
+    "updated_at": "",
+    "file_path": "data/help_articles/accessing-github-using-two-factor-authentication.md",
+    "sections": [
+      "In this article",
+      "[Performing 2FA when signing in to the website](#performing-2fa-when-signing-in-to-the-website)",
+      "[Using two-factor authentication with the command line](#using-two-factor-authentication-with-the-command-line)",
+      "[Troubleshooting](#troubleshooting)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-073",
+    "title": "Countries where SMS authentication is supported",
+    "category": "General",
+    "url": "https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/countries-where-sms-authentication-is-supported",
+    "updated_at": "",
+    "file_path": "data/help_articles/countries-where-sms-authentication-is-supported.md",
+    "sections": [
+      "In this article",
+      "[Supported countries and regions for SMS authentication](#supported-countries-and-regions-for-sms-authentication)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-074",
+    "title": "Account",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/get-started/account",
+    "updated_at": "",
+    "file_path": "data/help_articles/account.md",
+    "sections": [
+      "In this article",
+      "[About your GitHub account](#about-your-github-account)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-075",
+    "title": "Profile",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/get-started/profile",
+    "updated_at": "",
+    "file_path": "data/help_articles/profile.md",
+    "sections": [
+      "[About your GitHub profile](#about-your-github-profile)"
+    ]
+  },
+  {
+    "article_id": "KB-076",
+    "title": "Quickstart for your personal dashboard",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/get-started/personal-dashboard-quickstart",
+    "updated_at": "",
+    "file_path": "data/help_articles/personal-dashboard-quickstart.md",
+    "sections": [
+      "In this article",
+      "[Accessing your personal dashboard](#accessing-your-personal-dashboard)",
+      "[Finding your recent activity](#finding-your-recent-activity)",
+      "[Finding your top repositories and teams](#finding-your-top-repositories-and-teams)",
+      "[Staying up-to-date with activity from the community](#staying-up-to-date-with-activity-from-the-community)",
+      "[Working with GitHub Copilot from your dashboard](#working-with-github-copilot-from-your-dashboard)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-077",
+    "title": "About your profile",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/concepts/personal-profile",
+    "updated_at": "",
+    "file_path": "data/help_articles/personal-profile.md",
+    "sections": [
+      "In this article",
+      "[Key profile elements](#key-profile-elements)",
+      "[Your profile README](#your-profile-readme)",
+      "[Private profiles](#private-profiles)",
+      "[Profile visibility options](#profile-visibility-options)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-078",
+    "title": "Personal account management",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/concepts/account-management",
+    "updated_at": "",
+    "file_path": "data/help_articles/account-management.md",
+    "sections": [
+      "In this article",
+      "[About moving your work to an organization](#about-moving-your-work-to-an-organization)",
+      "[About deletion of your personal account](#about-deletion-of-your-personal-account)",
+      "[About unlinking your email address](#about-unlinking-your-email-address)",
+      "[About management of multiple accounts](#about-management-of-multiple-accounts)"
+    ]
+  },
+  {
+    "article_id": "KB-079",
+    "title": "Username changes",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/concepts/username-changes",
+    "updated_at": "",
+    "file_path": "data/help_articles/username-changes.md",
+    "sections": [
+      "In this article",
+      "[About username changes](#about-username-changes)",
+      "[Username trademarks](#username-trademarks)",
+      "[Repository references](#repository-references)",
+      "[Links to your previous profile page](#links-to-your-previous-profile-page)",
+      "[Accounts logged in on GitHub Mobile](#accounts-logged-in-on-github-mobile)",
+      "[Your Git commits](#your-git-commits)",
+      "[Your gists](#your-gists)",
+      "[CODEOWNERS files](#codeowners-files)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-080",
+    "title": "Email addresses",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/concepts/email-addresses",
+    "updated_at": "",
+    "file_path": "data/help_articles/email-addresses.md",
+    "sections": [
+      "In this article",
+      "[Adding an email address to your GitHub account](#adding-an-email-address-to-your-github-account)",
+      "[Changing your primary email address](#changing-your-primary-email-address)",
+      "[Email verification for personal accounts](#email-verification-for-personal-accounts)",
+      "[Email verification for managed user accounts](#email-verification-for-managed-user-accounts)",
+      "[Commit email addresses](#commit-email-addresses)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-081",
+    "title": "Contributions on your profile",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/concepts/contributions-on-your-profile",
+    "updated_at": "",
+    "file_path": "data/help_articles/contributions-on-your-profile.md",
+    "sections": [
+      "In this article",
+      "[About your contribution graph](#about-your-contribution-graph)",
+      "[Public and private repository activity](#public-and-private-repository-activity)",
+      "[Popular repositories](#popular-repositories)",
+      "[Pinned](#pinned)",
+      "[Contributions calendar](#contributions-calendar)",
+      "[Activity overview](#activity-overview)",
+      "[Contribution activity](#contribution-activity)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-082",
+    "title": "About organization membership",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/concepts/organization-membership",
+    "updated_at": "",
+    "file_path": "data/help_articles/organization-membership.md",
+    "sections": [
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-083",
+    "title": "Your organization's profile",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/concepts/organization-profile",
+    "updated_at": "",
+    "file_path": "data/help_articles/organization-profile.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-084",
+    "title": "Managing multiple accounts",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-management/managing-multiple-accounts",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-multiple-accounts.md",
+    "sections": [
+      "In this article",
+      "[Contributing to multiple accounts using HTTPS and personal access tokens](#contributing-to-multiple-accounts-using-https-and-personal-access-tokens)",
+      "[Contributing to multiple accounts using SSH and `GIT_SSH_COMMAND`](#contributing-to-multiple-accounts-using-ssh-and-git_ssh_command)",
+      "[Contributing to multiple accounts using SSH and multiple keys](#contributing-to-multiple-accounts-using-ssh-and-multiple-keys)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-085",
+    "title": "Creating an account on GitHub",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-management/creating-an-account-on-github",
+    "updated_at": "",
+    "file_path": "data/help_articles/creating-an-account-on-github.md",
+    "sections": [
+      "In this article",
+      "[About your personal account on GitHub](#about-your-personal-account-on-github)",
+      "[Signing up for a new personal account](#signing-up-for-a-new-personal-account)",
+      "[Next steps](#next-steps)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-086",
+    "title": "Merging multiple personal accounts",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-management/merging-multiple-personal-accounts",
+    "updated_at": "",
+    "file_path": "data/help_articles/merging-multiple-personal-accounts.md",
+    "sections": [
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-087",
+    "title": "Changing your username",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-management/changing-your-username",
+    "updated_at": "",
+    "file_path": "data/help_articles/changing-your-username.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "[Prerequisites](#prerequisites)",
+      "[Changing your username](#changing-your-username)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-088",
+    "title": "Moving your work to an organization",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-management/moving-your-work-to-an-organization",
+    "updated_at": "",
+    "file_path": "data/help_articles/moving-your-work-to-an-organization.md",
+    "sections": [
+      "In this article",
+      "[Keeping your username for the organization](#keeping-your-username-for-the-organization)",
+      "[Moving your work to an organization](#moving-your-work-to-an-organization)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-089",
+    "title": "Unlinking your email address from a locked account",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-management/unlinking-your-email-address-from-a-locked-account",
+    "updated_at": "",
+    "file_path": "data/help_articles/unlinking-your-email-address-from-a-locked-account.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-090",
+    "title": "Deleting your personal account",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-management/deleting-your-personal-account",
+    "updated_at": "",
+    "file_path": "data/help_articles/deleting-your-personal-account.md",
+    "sections": [
+      "In this article",
+      "[Back up your account data](#back-up-your-account-data)",
+      "[Deleting your personal account](#deleting-your-personal-account)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-091",
+    "title": "Managing security and analysis features",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-settings/managing-security-and-analysis-features",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-security-and-analysis-features.md",
+    "sections": [
+      "In this article",
+      "[Enabling or disabling features for existing repositories](#enabling-or-disabling-features-for-existing-repositories)",
+      "[Enabling or disabling features for new repositories](#enabling-or-disabling-features-for-new-repositories)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-092",
+    "title": "Managing your tab size rendering preference",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-settings/managing-your-tab-size-rendering-preference",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-your-tab-size-rendering-preference.md",
+    "sections": [
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-093",
+    "title": "Manage cookie preferences",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-settings/manage-cookie-preferences",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-cookie-preferences.md",
+    "sections": [
+      "In this article",
+      "[Changing your cookie preferences](#changing-your-cookie-preferences)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-094",
+    "title": "Managing accessibility settings",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-settings/managing-accessibility-settings",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-accessibility-settings.md",
+    "sections": [
+      "In this article",
+      "[Managing the appearance of links](#managing-the-appearance-of-links)",
+      "[Managing keyboard shortcuts](#managing-keyboard-shortcuts)",
+      "[Managing motion](#managing-motion)",
+      "[Managing appearance settings for better contrast](#managing-appearance-settings-for-better-contrast)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-095",
+    "title": "Prepare for job change",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-settings/prepare-for-job-change",
+    "updated_at": "",
+    "file_path": "data/help_articles/prepare-for-job-change.md",
+    "sections": [
+      "In this article",
+      "[Update your personal account information](#update-your-personal-account-information)",
+      "[Leave organization memberships](#leave-organization-memberships)",
+      "[Clean up professional repository associations](#clean-up-professional-repository-associations)"
+    ]
+  },
+  {
+    "article_id": "KB-096",
+    "title": "Set your hiring status",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/account-settings/set-your-hiring-status",
+    "updated_at": "",
+    "file_path": "data/help_articles/set-your-hiring-status.md",
+    "sections": [
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-097",
+    "title": "Managing your profile README",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-your-profile-readme.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "[Prerequisites](#prerequisites)",
+      "[Adding a profile README](#adding-a-profile-readme)",
+      "[Removing a profile README](#removing-a-profile-readme)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-098",
+    "title": "Pinning items to your profile",
+    "category": "General",
+    "url": "https://docs.github.com/en/account-and-profile/how-tos/profile-customization/pinning-items-to-your-profile",
+    "updated_at": "",
+    "file_path": "data/help_articles/pinning-items-to-your-profile.md",
+    "sections": [
+      "In this article",
+      "[Pinning items to your profile](#pinning-items-to-your-profile)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-099",
+    "title": "How GitHub billing works",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/get-started/how-billing-works",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-billing-works.md",
+    "sections": [
+      "In this article",
+      "[What GitHub charges for](#what-github-charges-for)",
+      "[How does billing work?](#how-does-billing-work)",
+      "[When will I be charged?](#when-will-i-be-charged)",
+      "[How do I see what I'm billed for?](#how-do-i-see-what-im-billed-for)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-100",
+    "title": "Introduction to billing and licensing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/get-started/introduction-to-billing",
+    "updated_at": "",
+    "file_path": "data/help_articles/introduction-to-billing.md",
+    "sections": [
+      "In this article",
+      "[Key functionalities](#key-functionalities)",
+      "[Accessing the billing pages](#accessing-the-billing-pages)",
+      "[Accessing billing information programmatically](#accessing-billing-information-programmatically)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-101",
+    "title": "Billing manager onboarding",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/get-started/billing-manager-onboard",
+    "updated_at": "",
+    "file_path": "data/help_articles/billing-manager-onboard.md",
+    "sections": [
+      "In this article",
+      "[Introduction to the billing manager role](#introduction-to-the-billing-manager-role)",
+      "[1. Understand how GitHub charges for use](#1-understand-how-github-charges-for-use)",
+      "[2. Monitor usage and spending](#2-monitor-usage-and-spending)",
+      "[3. Control costs by setting budgets and alerts](#3-control-costs-by-setting-budgets-and-alerts)",
+      "[4. Attribute costs (enterprise only)](#4-attribute-costs-enterprise-only)",
+      "[5. Collaborate and communicate](#5-collaborate-and-communicate)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-102",
+    "title": "Billing cycles",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/billing-cycles",
+    "updated_at": "",
+    "file_path": "data/help_articles/billing-cycles.md",
+    "sections": [
+      "In this article",
+      "[Billing cycles for metered products](#billing-cycles-for-metered-products)",
+      "[Included compute usage reset](#included-compute-usage-reset)",
+      "[Billing cycles for volume-based products](#billing-cycles-for-volume-based-products)",
+      "[How mid-cycle changes affect your billing](#how-mid-cycle-changes-affect-your-billing)",
+      "[Changing your billing cycle](#changing-your-billing-cycle)",
+      "[Where to find usage details for specific products](#where-to-find-usage-details-for-specific-products)"
+    ]
+  },
+  {
+    "article_id": "KB-103",
+    "title": "Budgets and alerts",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/budgets-and-alerts",
+    "updated_at": "",
+    "file_path": "data/help_articles/budgets-and-alerts.md",
+    "sections": [
+      "In this article",
+      "[Stopping usage](#stopping-usage)",
+      "[Types and scopes](#types-and-scopes)",
+      "[Roles and access for budgets](#roles-and-access-for-budgets)",
+      "[Budget alerts](#budget-alerts)",
+      "[Included usage alerts](#included-usage-alerts)",
+      "[Your first billing cycle after creating a budget](#your-first-billing-cycle-after-creating-a-budget)",
+      "[Budget limitation](#budget-limitation)",
+      "[Set up a budget](#set-up-a-budget)"
+    ]
+  },
+  {
+    "article_id": "KB-104",
+    "title": "Cost centers",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/cost-centers",
+    "updated_at": "",
+    "file_path": "data/help_articles/cost-centers.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "[Cost center creation](#cost-center-creation)",
+      "[Cost center allocation](#cost-center-allocation)",
+      "[Controlling included usage](#controlling-included-usage)",
+      "[Cost center limitations](#cost-center-limitations)"
+    ]
+  },
+  {
+    "article_id": "KB-105",
+    "title": "Azure subscription payments",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/azure-subscriptions",
+    "updated_at": "",
+    "file_path": "data/help_articles/azure-subscriptions.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "[Payment using an Azure subscription](#payment-using-an-azure-subscription)",
+      "[Billing cycle for Azure](#billing-cycle-for-azure)",
+      "[Use of GitHub Enterprise Cloud through a Microsoft Enterprise Agreement](#use-of-github-enterprise-cloud-through-a-microsoft-enterprise-agreement)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-106",
+    "title": "Impact of changing your plan on billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/impact-of-plan-changes",
+    "updated_at": "",
+    "file_path": "data/help_articles/impact-of-plan-changes.md",
+    "sections": [
+      "In this article",
+      "[How plan changes affect billing](#how-plan-changes-affect-billing)",
+      "[Examples](#examples)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-107",
+    "title": "Discounted plans for GitHub accounts",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/discounted-plans",
+    "updated_at": "",
+    "file_path": "data/help_articles/discounted-plans.md",
+    "sections": [
+      "In this article",
+      "[Discounts for personal accounts](#discounts-for-personal-accounts)",
+      "[Discounts for schools and universities](#discounts-for-schools-and-universities)",
+      "[Discounts for nonprofits and libraries](#discounts-for-nonprofits-and-libraries)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-108",
+    "title": "Billing for GitHub Enterprise",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/enterprise-billing/billing-for-enterprises",
+    "updated_at": "",
+    "file_path": "data/help_articles/billing-for-enterprises.md",
+    "sections": [
+      "In this article",
+      "[What's included in my GitHub Enterprise Cloud bill?](#whats-included-in-my-github-enterprise-cloud-bill)",
+      "[What's included in my GitHub Enterprise Server bill?](#whats-included-in-my-github-enterprise-server-bill)",
+      "[Paying for your enterprise](#paying-for-your-enterprise)",
+      "[Invoiced customers](#invoiced-customers)",
+      "[License costs](#license-costs)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-109",
+    "title": "Usage-based billing for enterprise licenses",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/enterprise-billing/usage-based-licenses",
+    "updated_at": "",
+    "file_path": "data/help_articles/usage-based-licenses.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "[Do I have usage-based billing?](#do-i-have-usage-based-billing)",
+      "[Can I use GitHub Enterprise Server?](#can-i-use-github-enterprise-server)",
+      "[Can I use a Visual Studio bundle?](#can-i-use-a-visual-studio-bundle)",
+      "[How are metered licenses measured?](#how-are-metered-licenses-measured)",
+      "[Which payment methods can I use?](#which-payment-methods-can-i-use)"
+    ]
+  },
+  {
+    "article_id": "KB-110",
+    "title": "Combined GitHub Enterprise cloud and server use",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/enterprise-billing/combined-enterprise-use",
+    "updated_at": "",
+    "file_path": "data/help_articles/combined-enterprise-use.md",
+    "sections": [
+      "In this article",
+      "[About enterprise deployments](#about-enterprise-deployments)",
+      "[About licensing for GitHub Enterprise](#about-licensing-for-github-enterprise)",
+      "[Syncing licenses](#syncing-licenses)",
+      "[Usage-based and volume licensing](#usage-based-and-volume-licensing)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-111",
+    "title": "License files for GitHub Enterprise Server",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/enterprise-billing/ghes-license-files",
+    "updated_at": "",
+    "file_path": "data/help_articles/ghes-license-files.md",
+    "sections": [
+      "In this article",
+      "[About license files](#about-license-files)",
+      "[Next steps](#next-steps)"
+    ]
+  },
+  {
+    "article_id": "KB-112",
+    "title": "Combined use of GitHub Enterprise and Azure DevOps",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/enterprise-billing/azure-devops-licenses",
+    "updated_at": "",
+    "file_path": "data/help_articles/azure-devops-licenses.md",
+    "sections": [
+      "Who can use this feature?"
+    ]
+  },
+  {
+    "article_id": "KB-113",
+    "title": "GitHub Actions billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-actions.md",
+    "sections": [
+      "In this article",
+      "[How use of GitHub Actions is measured](#how-use-of-github-actions-is-measured)",
+      "[How storage billing works](#how-storage-billing-works)",
+      "[Included compute usage and storage](#included-compute-usage-and-storage)",
+      "[Using more than your included compute usage](#using-more-than-your-included-compute-usage)",
+      "[Paying for additional GitHub Actions use](#paying-for-additional-github-actions-use)",
+      "[Managing your budget for GitHub Actions](#managing-your-budget-for-github-actions)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-114",
+    "title": "GitHub Advanced Security license billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-advanced-security",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-advanced-security.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "[Licenses for GitHub Advanced Security](#licenses-for-github-advanced-security)",
+      "[How usage of GitHub Advanced Security licenses is measured](#how-usage-of-github-advanced-security-licenses-is-measured)",
+      "[Free use of GitHub Advanced Security features](#free-use-of-github-advanced-security-features)",
+      "[How AI feature usage is billed](#how-ai-feature-usage-is-billed)",
+      "[Using more than your planned licenses](#using-more-than-your-planned-licenses)",
+      "[Paying for GitHub Advanced Security licenses](#paying-for-github-advanced-security-licenses)",
+      "[Managing your budget for Advanced Security](#managing-your-budget-for-advanced-security)",
+      "[Disabling GitHub Advanced Security in an enterprise](#disabling-github-advanced-security-in-an-enterprise)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-115",
+    "title": "GitHub Codespaces billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-codespaces",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-codespaces.md",
+    "sections": [
+      "In this article",
+      "[How use of GitHub Codespaces is measured](#how-use-of-github-codespaces-is-measured)",
+      "[Free and billed use by personal accounts](#free-and-billed-use-by-personal-accounts)",
+      "[Paying for use](#paying-for-use)",
+      "[How costs are assigned to a billable account](#how-costs-are-assigned-to-a-billable-account)",
+      "[Managing your budget for GitHub Codespaces](#managing-your-budget-for-github-codespaces)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-116",
+    "title": "GitHub Code Quality billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-code-quality",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-code-quality.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "Up next",
+      "[How GitHub Code Quality billing is measured](#how-github-code-quality-billing-is-measured)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-117",
+    "title": "GitHub Copilot billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-copilot-billing",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-copilot-billing.md",
+    "sections": [
+      "In this article",
+      "[Individual plans](#individual-plans)",
+      "[Organizations and enterprises](#organizations-and-enterprises)"
+    ]
+  },
+  {
+    "article_id": "KB-118",
+    "title": "GitHub Copilot licenses",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-copilot-licenses",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-copilot-licenses.md",
+    "sections": [
+      "In this article",
+      "[Licenses for Copilot](#licenses-for-copilot)",
+      "[Free use of Copilot](#free-use-of-copilot)",
+      "[How usage of Copilot licenses is measured](#how-usage-of-copilot-licenses-is-measured)",
+      "[Using more than your plan's included seats](#using-more-than-your-plans-included-seats)",
+      "[Paying for Copilot licenses](#paying-for-copilot-licenses)",
+      "[Managing your budget for Copilot licenses](#managing-your-budget-for-copilot-licenses)"
+    ]
+  },
+  {
+    "article_id": "KB-119",
+    "title": "GitHub Packages billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-packages",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-packages.md",
+    "sections": [
+      "In this article",
+      "[How use of GitHub Packages is measured](#how-use-of-github-packages-is-measured)",
+      "[Free use of GitHub Packages](#free-use-of-github-packages)",
+      "[Using more than your included quota](#using-more-than-your-included-quota)",
+      "[Paying for additional GitHub Packages use](#paying-for-additional-github-packages-use)",
+      "[Managing your budget for GitHub Packages](#managing-your-budget-for-github-packages)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-120",
+    "title": "Billing for cloud and local sandboxes for GitHub Copilot",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/cloud-and-local-sandboxes",
+    "updated_at": "",
+    "file_path": "data/help_articles/cloud-and-local-sandboxes.md",
+    "sections": [
+      "In this article",
+      "[How sandbox usage is measured](#how-sandbox-usage-is-measured)",
+      "[Free and billed use](#free-and-billed-use)",
+      "[Paying for use](#paying-for-use)",
+      "[How costs are assigned to a billable account](#how-costs-are-assigned-to-a-billable-account)",
+      "[Managing your budget for cloud sandboxes](#managing-your-budget-for-cloud-sandboxes)",
+      "[Viewing your cloud sandbox usage](#viewing-your-cloud-sandbox-usage)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-121",
+    "title": "Git Large File Storage billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/git-lfs",
+    "updated_at": "",
+    "file_path": "data/help_articles/git-lfs.md",
+    "sections": [
+      "In this article",
+      "[How use of Git LFS is measured](#how-use-of-git-lfs-is-measured)",
+      "[Free use of Git LFS](#free-use-of-git-lfs)",
+      "[Using more than your included quota](#using-more-than-your-included-quota)",
+      "[Paying for additional Git LFS use](#paying-for-additional-git-lfs-use)",
+      "[Included usage alerts for Git LFS](#included-usage-alerts-for-git-lfs)",
+      "[Managing your budget for Git LFS](#managing-your-budget-for-git-lfs)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-122",
+    "title": "GitHub Sponsors billing",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/third-party-payments/github-sponsors",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-sponsors.md",
+    "sections": [
+      "In this article",
+      "[What a sponsorship billing entry represents](#what-a-sponsorship-billing-entry-represents)",
+      "[Unified payment method and billing date](#unified-payment-method-and-billing-date)",
+      "[Fees](#fees)",
+      "[Privacy](#privacy)",
+      "[How sponsorship billing works](#how-sponsorship-billing-works)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-123",
+    "title": "GitHub Marketplace app subscriptions",
+    "category": "General",
+    "url": "https://docs.github.com/en/billing/concepts/third-party-payments/github-marketplace-apps",
+    "updated_at": "",
+    "file_path": "data/help_articles/github-marketplace-apps.md",
+    "sections": [
+      "Who can use this feature?",
+      "In this article",
+      "[Core billing model](#core-billing-model)",
+      "[Free trials](#free-trials)",
+      "[Unit plan limits](#unit-plan-limits)",
+      "[Plan changes and cancellation](#plan-changes-and-cancellation)",
+      "[Privacy](#privacy)",
+      "[Further reading](#further-reading)"
+    ]
+  },
+  {
+    "article_id": "KB-124",
+    "title": "Switching between stores",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/logging-in/store-switcher",
+    "updated_at": "",
+    "file_path": "data/help_articles/store-switcher.md",
+    "sections": [
+      "On this page",
+      "Keep track of multiple stores",
+      "Accessing dashboards from the store switcher",
+      "Add stores to your Shopify App Store list",
+      "Using the store switcher to change between stores",
+      "Switching stores in the Shopify Help Center",
+      "Troubleshooting common issues"
+    ]
+  },
+  {
+    "article_id": "KB-125",
+    "title": "Managing Shopify billing",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-billing.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-126",
+    "title": "Managing pricing plans",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/manage-pricing-plan",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-pricing-plan.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-127",
+    "title": "Managing users and permissions",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/users",
+    "updated_at": "",
+    "file_path": "data/help_articles/users.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-128",
+    "title": "Managing organization and store names",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/manage-org-settings",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-org-settings.md",
+    "sections": [
+      "On this page",
+      "Update organization name",
+      "Store identifiers",
+      "Update internal store name and initials",
+      "Update a store internal icon"
+    ]
+  },
+  {
+    "article_id": "KB-129",
+    "title": "Managing store details",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/manage-store-details",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-store-details.md",
+    "sections": [
+      "On this page",
+      "Manage store details",
+      "Change your store address"
+    ]
+  },
+  {
+    "article_id": "KB-130",
+    "title": "Grouping a store into an organization",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/manage-orgs/group-store",
+    "updated_at": "",
+    "file_path": "data/help_articles/group-store.md",
+    "sections": [
+      "On this page",
+      "Eligibility requirements",
+      "Why Shopify Plus stores can't use store grouping",
+      "Considerations",
+      "Group stores",
+      "Troubleshooting store grouping",
+      "FAQ",
+      "Before you contact Shopify Support about store grouping"
+    ]
+  },
+  {
+    "article_id": "KB-131",
+    "title": "Changing or transferring Shopify store ownership",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/change-transfer-ownership",
+    "updated_at": "",
+    "file_path": "data/help_articles/change-transfer-ownership.md",
+    "sections": [
+      "On this page",
+      "Considerations for changing ownership",
+      "Changing ownership to an existing user",
+      "Considerations for transferring ownership",
+      "Preparations for transferring ownership",
+      "Selling your store",
+      "Checklist for preparing your store for a transfer",
+      "Transfer ownership outside your store or organization",
+      "Accept ownership of a transfer"
+    ]
+  },
+  {
+    "article_id": "KB-132",
+    "title": "Contacting Shopify Support",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/contact-shopify-support",
+    "updated_at": "",
+    "file_path": "data/help_articles/contact-shopify-support.md",
+    "sections": [
+      "On this page",
+      "Support for the Shop app",
+      "Getting help with apps",
+      "Getting help with code questions",
+      "Support for free themes from Shopify",
+      "Support for paid third-party themes",
+      "Contacting Shopify Support"
+    ]
+  },
+  {
+    "article_id": "KB-133",
+    "title": "Logging in to a Shopify account",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/logging-in",
+    "updated_at": "",
+    "file_path": "data/help_articles/logging-in.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-134",
+    "title": "Managing Shopify account details",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-account",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-account.md",
+    "sections": [
+      "On this page",
+      "Account and security page",
+      "Update your Shopify account details",
+      "Update your Shopify account email address",
+      "Add, edit, or remove a phone number from your Shopify account",
+      "Update your timezone"
+    ]
+  },
+  {
+    "article_id": "KB-135",
+    "title": "Managing stores and organizations",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-orgs-and-stores.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-136",
+    "title": "Managing business entities",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/business-entities",
+    "updated_at": "",
+    "file_path": "data/help_articles/business-entities.md",
+    "sections": [
+      "On this page",
+      "Considerations",
+      "User permission requirements",
+      "Adding a business entity",
+      "Managing business entities",
+      "Manage people",
+      "Managing government identifications",
+      "Manage documents",
+      "View government identification and documentation details"
+    ]
+  },
+  {
+    "article_id": "KB-137",
+    "title": "Choosing an account language and region",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/languages",
+    "updated_at": "",
+    "file_path": "data/help_articles/languages.md",
+    "sections": [
+      "On this page",
+      "Change your account language",
+      "Change your account region",
+      "Reporting admin language issues",
+      "Available languages"
+    ]
+  },
+  {
+    "article_id": "KB-138",
+    "title": "Resolving unauthorized use of an email address on Shopify",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/resolving-unauth-use-of-email",
+    "updated_at": "",
+    "file_path": "data/help_articles/resolving-unauth-use-of-email.md",
+    "sections": [
+      "On this page",
+      "Self-service resolution",
+      "Handling two-step authentication on the account",
+      "Dealing with accounts marked as inactive",
+      "Requesting email erasure"
+    ]
+  },
+  {
+    "article_id": "KB-139",
+    "title": "Working with Shopify Partners",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/working_with_Shopify_Partners",
+    "updated_at": "",
+    "file_path": "data/help_articles/working_with_shopify_partners.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-140",
+    "title": "Reopening your store from the Pause and Build plan",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/manage-pricing-plan/pause-store",
+    "updated_at": "",
+    "file_path": "data/help_articles/pause-store.md",
+    "sections": [
+      "On this page",
+      "How the Pause and Build plan works",
+      "Considerations for reopening your store from the Pause and Build plan",
+      "Reopen your store from the Pause and Build plan",
+      "Troubleshooting the Pause and Build plan",
+      "Before you contact Shopify Support about the Pause and Build plan"
+    ]
+  },
+  {
+    "article_id": "KB-141",
+    "title": "Deactivating and reactivating your Shopify store",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-orgs-and-stores/manage-pricing-plan/deactivate-store",
+    "updated_at": "",
+    "file_path": "data/help_articles/deactivate-store.md",
+    "sections": [
+      "On this page",
+      "Considerations before deactivating your store",
+      "Deactivating your Shopify store during a free trial or promotional pricing period",
+      "Cancel your subscription and deactivate your Shopify store",
+      "Troubleshooting two-step authentication issues during store deactivation",
+      "Reactivate your plan",
+      "Delete your data",
+      "Reactivate your store"
+    ]
+  },
+  {
+    "article_id": "KB-142",
+    "title": "Managing payment methods for Shopify bills",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/paying-your-bills/managing-payments/managing-payment-methods",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-payment-methods.md",
+    "sections": [
+      "On this page",
+      "Add a billing payment method",
+      "Update a card payment method",
+      "Adding a backup payment method",
+      "Delete an additional payment method",
+      "Change the billing address on your payment card"
+    ]
+  },
+  {
+    "article_id": "KB-143",
+    "title": "Upcoming and past Shopify bills",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/managing-your-bills/viewing-your-bills/upcoming-past-bills",
+    "updated_at": "",
+    "file_path": "data/help_articles/upcoming-past-bills.md",
+    "sections": [
+      "On this page",
+      "View your upcoming Shopify bill",
+      "View your past Shopify bills"
+    ]
+  },
+  {
+    "article_id": "KB-144",
+    "title": "Paying Shopify bills in a local currency",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/paying-your-bills/managing-payments/local-currency",
+    "updated_at": "",
+    "file_path": "data/help_articles/local-currency.md",
+    "sections": [
+      "On this page",
+      "Supported countries and regions for local currency billing",
+      "Change your billing currency",
+      "Determining which billing charges are converted to your local currency"
+    ]
+  },
+  {
+    "article_id": "KB-145",
+    "title": "Types of charges on Shopify bills",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges",
+    "updated_at": "",
+    "file_path": "data/help_articles/types-of-charges.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-146",
+    "title": "Resolving unknown charges on Shopify bills",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/unknown-charge",
+    "updated_at": "",
+    "file_path": "data/help_articles/unknown-charge.md",
+    "sections": [
+      "On this page",
+      "Overview of billing and charge notifications",
+      "Details on billing and primary payment methods",
+      "Identify unknown charges on your Shopify bill",
+      "How to use the Forgot Your Store? tool to find store information",
+      "Understanding different sources of unexpected Shopify charges",
+      "Resolve unrecognized charges or billing discrepancies",
+      "Request a refund for unauthorized or incorrect charges",
+      "Before you contact Shopify Support about an unknown charge"
+    ]
+  },
+  {
+    "article_id": "KB-147",
+    "title": "Shopify billing and tax responsibilities",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/billing-charges/types-of-charges/taxes",
+    "updated_at": "",
+    "file_path": "data/help_articles/taxes.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-148",
+    "title": "Managing Shopify bills",
+    "category": "General",
+    "url": "https://help.shopify.com/en/manual/your-account/manage-billing/managing-your-bills",
+    "updated_at": "",
+    "file_path": "data/help_articles/managing-your-bills.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-149",
+    "title": "Overview | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/382-overview",
+    "updated_at": "",
+    "file_path": "data/help_articles/overview.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-150",
+    "title": "Getting Started | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/1865264-getting-started",
+    "updated_at": "",
+    "file_path": "data/help_articles/getting-started.md",
+    "sections": [
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-151",
+    "title": "Operator | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/19634087-operator",
+    "updated_at": "",
+    "file_path": "data/help_articles/operator.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-152",
+    "title": "Fin AI Agent | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/6485365-fin-ai-agent",
+    "updated_at": "",
+    "file_path": "data/help_articles/fin-ai-agent.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-153",
+    "title": "Channels | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/10723236-channels",
+    "updated_at": "",
+    "file_path": "data/help_articles/channels.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-154",
+    "title": "Inbox | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/3497068-inbox",
+    "updated_at": "",
+    "file_path": "data/help_articles/inbox.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-155",
+    "title": "Workflows | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2094721-workflows",
+    "updated_at": "",
+    "file_path": "data/help_articles/workflows.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-156",
+    "title": "Knowledge | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/9615439-knowledge",
+    "updated_at": "",
+    "file_path": "data/help_articles/knowledge.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-157",
+    "title": "Reports | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2094752-reports",
+    "updated_at": "",
+    "file_path": "data/help_articles/reports.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-158",
+    "title": "Outbound | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2091449-outbound",
+    "updated_at": "",
+    "file_path": "data/help_articles/outbound.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-159",
+    "title": "Contacts | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2094808-contacts",
+    "updated_at": "",
+    "file_path": "data/help_articles/contacts.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-160",
+    "title": "Workforce Management  | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/19649382-workforce-management",
+    "updated_at": "",
+    "file_path": "data/help_articles/workforce-management.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-161",
+    "title": "Apps & Integrations | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2094744-apps-integrations",
+    "updated_at": "",
+    "file_path": "data/help_articles/apps-integrations.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-162",
+    "title": "Mobile SDKs | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2094798-mobile-sdks",
+    "updated_at": "",
+    "file_path": "data/help_articles/mobile-sdks.md",
+    "sections": [
+      "Articles",
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-163",
+    "title": "Community | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2847869-community",
+    "updated_at": "",
+    "file_path": "data/help_articles/community.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-164",
+    "title": "Academy | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/2493871-academy",
+    "updated_at": "",
+    "file_path": "data/help_articles/academy.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-165",
+    "title": "Security & Privacy | Intercom Help",
+    "category": "General",
+    "url": "https://www.intercom.com/help/en/collections/384-security-privacy",
+    "updated_at": "",
+    "file_path": "data/help_articles/security-privacy.md",
+    "sections": [
+      "Collections"
+    ]
+  },
+  {
+    "article_id": "KB-166",
+    "title": "An admin’s guide to getting started with Custom Agents",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/admin-guide-to-getting-started-with-custom-agents",
+    "updated_at": "",
+    "file_path": "data/help_articles/admin-guide-to-getting-started-with-custom-agents.md",
+    "sections": [
+      "[Lay the groundwork for Custom Agents](/help/guides/admin-guide-to-getting-started-with-custom-agents?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#lay-the-groundwork-for-custom-agents)",
+      "[Monitor and fine-tune your first Custom Agents](/help/guides/admin-guide-to-getting-started-with-custom-agents?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#monitor-and-fine-tune-your-first-custom-agents)",
+      "[Grow your Custom Agent footprint with confidence](/help/guides/admin-guide-to-getting-started-with-custom-agents?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#grow-your-custom-agent-footprint-with-confidence)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-167",
+    "title": "How to set up Claude agents on your team's Notion task board",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/how-to-set-up-claude-agents-on-your-teams-notion-task-board",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-to-set-up-claude-agents-on-your-teams-notion-task-board.md",
+    "sections": [
+      "[How do External Agents work in Notion?](/help/guides/how-to-set-up-claude-agents-on-your-teams-notion-task-board?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-do-external-agents-work-in-notion)",
+      "[What you'll build](/help/guides/how-to-set-up-claude-agents-on-your-teams-notion-task-board?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#what-you'll-build)",
+      "[Tips for adopting Claude agents with your team](/help/guides/how-to-set-up-claude-agents-on-your-teams-notion-task-board?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#tips-for-adopting-claude-agents-with-your-team)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-168",
+    "title": "Unleashing productivity with Notion's Slack integration",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/unleashing-productivity-with-notions-slack-integration",
+    "updated_at": "",
+    "file_path": "data/help_articles/unleashing-productivity-with-notions-slack-integration.md",
+    "sections": [
+      "[An integrated workspace drives momentum, productivity, and collaboration](/help/guides/unleashing-productivity-with-notions-slack-integration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#an-integrated-workspace-drives-momentum-productivity-and-collaboration)",
+      "[How to integrate Slack with Notion](/help/guides/unleashing-productivity-with-notions-slack-integration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-to-integrate-slack-with-notion)",
+      "[Set up notifications between Slack and Notion databases](/help/guides/unleashing-productivity-with-notions-slack-integration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#set-up-notifications-between-slack-and-notion-databases)",
+      "[Capture tasks, feedback, or bugs that come up in Slack in just a few clicks](/help/guides/unleashing-productivity-with-notions-slack-integration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#capture-tasks-feedback-or-bugs-that-come-up-in-slack-in-just-a-few-clicks)",
+      "[**Provide richer context to conversations using link previews**](/help/guides/unleashing-productivity-with-notions-slack-integration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#provide-richer-context-to-conversations-using-link-previews)",
+      "[Harness the power of AI to get insights across Notion and Slack](/help/guides/unleashing-productivity-with-notions-slack-integration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#harness-the-power-of-ai-to-get-insights-across-notion-and-slack)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-169",
+    "title": "The ultimate quickstart guide to Notion for Enterprise",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/the-ultimate-quickstart-guide-to-notion-for-enterprise",
+    "updated_at": "",
+    "file_path": "data/help_articles/the-ultimate-quickstart-guide-to-notion-for-enterprise.md",
+    "sections": [
+      "[Getting started with Notion Enterprise](/help/guides/the-ultimate-quickstart-guide-to-notion-for-enterprise?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#getting-started-with-notion-enterprise)",
+      "[An Introduction to Workspace Settings](/help/guides/the-ultimate-quickstart-guide-to-notion-for-enterprise?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#an-introduction-to-workspace-settings)",
+      "[Managing Users in Notion](/help/guides/the-ultimate-quickstart-guide-to-notion-for-enterprise?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#managing-users-in-notion)",
+      "[Managing your domain in Notion](/help/guides/the-ultimate-quickstart-guide-to-notion-for-enterprise?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#managing-your-domain-in-notion)",
+      "[Workspace consolidation](/help/guides/the-ultimate-quickstart-guide-to-notion-for-enterprise?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#workspace-consolidation)",
+      "[Data, Reporting, & Auditing](/help/guides/the-ultimate-quickstart-guide-to-notion-for-enterprise?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#data-reporting-&-auditing)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-170",
+    "title": "Database properties help organize your team’s information",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/database-properties-help-organize-your-teams-information",
+    "updated_at": "",
+    "file_path": "data/help_articles/database-properties-help-organize-your-teams-information.md",
+    "sections": [
+      "[Basic properties for every database](/help/guides/database-properties-help-organize-your-teams-information?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#basic-properties-for-every-database)",
+      "[Need to store different types of information? Use these properties](/help/guides/database-properties-help-organize-your-teams-information?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#need-to-store-different-types-of-information-use-these-properties)",
+      "[Advanced properties for better project management](/help/guides/database-properties-help-organize-your-teams-information?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#advanced-properties-for-better-project-management)",
+      "[Display only the properties you need to see](/help/guides/database-properties-help-organize-your-teams-information?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#display-only-the-properties-you-need-to-see)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-171",
+    "title": "Who should be a workspace member, and who should be a guest?",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/who-should-be-a-workspace-member-who-should-be-a-guest",
+    "updated_at": "",
+    "file_path": "data/help_articles/who-should-be-a-workspace-member-who-should-be-a-guest.md",
+    "sections": [
+      "[Members are part of your organization](/help/guides/who-should-be-a-workspace-member-who-should-be-a-guest?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#members-are-part-of-your-organization)",
+      "[Guests are collaborators working on specific projects](/help/guides/who-should-be-a-workspace-member-who-should-be-a-guest?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#guests-are-collaborators-working-on-specific-projects)",
+      "[People from your company need to be members, not guests](/help/guides/who-should-be-a-workspace-member-who-should-be-a-guest?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#people-from-your-company-need-to-be-members-not-guests)",
+      "[Who can invite a guest?](/help/guides/who-should-be-a-workspace-member-who-should-be-a-guest?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#who-can-invite-a-guest)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-172",
+    "title": "An admin’s guide to setting up Notion Notetaker",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/an-admins-guide-to-setting-up-notion-notetaker",
+    "updated_at": "",
+    "file_path": "data/help_articles/an-admins-guide-to-setting-up-notion-notetaker.md",
+    "sections": [
+      "[**Set your team up to capture meetings reliably**](/help/guides/an-admins-guide-to-setting-up-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#set-your-team-up-to-capture-meetings-reliably)",
+      "[**Give meeting notes a home in your workspace**](/help/guides/an-admins-guide-to-setting-up-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#give-meeting-notes-a-home-in-your-workspace)",
+      "[**Set up privacy and security controls**](/help/guides/an-admins-guide-to-setting-up-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#set-up-privacy-and-security-controls)",
+      "[**Share meeting notes with the right people**](/help/guides/an-admins-guide-to-setting-up-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#share-meeting-notes-with-the-right-people)",
+      "[**Bring your existing meeting history into Notion**](/help/guides/an-admins-guide-to-setting-up-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#bring-your-existing-meeting-history-into-notion)",
+      "[**Automate follow-up work with Meeting Skills**](/help/guides/an-admins-guide-to-setting-up-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#automate-follow-up-work-with-meeting-skills)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-173",
+    "title": "Preserve perfect meeting memory with Notion Notetaker",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker",
+    "updated_at": "",
+    "file_path": "data/help_articles/preserve-perfect-meeting-memory-with-notion-notetaker.md",
+    "sections": [
+      "[Get started with Notion Notetaker](/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#get-started-with-notion-notetaker)",
+      "[Weave Notion Notetaker into your daily schedule](/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#weave-notion-notetaker-into-your-daily-schedule)",
+      "[Make your meetings more effective](/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#make-your-meetings-more-effective)",
+      "[Organize and connect your meeting notes](/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#organize-and-connect-your-meeting-notes)",
+      "[Review and share your meeting summaries](/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#review-and-share-your-meeting-summaries)",
+      "[Take action with Meeting Skills](/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#take-action-with-meeting-skills)",
+      "[Get quick answers from your meeting history](/help/guides/preserve-perfect-meeting-memory-with-notion-notetaker?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#get-quick-answers-from-your-meeting-history)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-174",
+    "title": "How to scale skills across your Notion workspace",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/how-to-scale-skills-across-your-notion-workspace",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-to-scale-skills-across-your-notion-workspace.md",
+    "sections": [
+      "[Build skills your team can use](/help/guides/how-to-scale-skills-across-your-notion-workspace?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#build-skills-your-team-can-use)",
+      "[How to find and organize skills in your workspace](/help/guides/how-to-scale-skills-across-your-notion-workspace?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-to-find-and-organize-skills-in-your-workspace)",
+      "[Build skills that are easy to maintain](/help/guides/how-to-scale-skills-across-your-notion-workspace?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#build-skills-that-are-easy-to-maintain)",
+      "[Share skills with the right people](/help/guides/how-to-scale-skills-across-your-notion-workspace?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#share-skills-with-the-right-people)",
+      "[Set workspace-wide defaults and controls](/help/guides/how-to-scale-skills-across-your-notion-workspace?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#set-workspace-wide-defaults-and-controls)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-175",
+    "title": "Getting started with skills in Notion",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/getting-started-with-skills-in-notion",
+    "updated_at": "",
+    "file_path": "data/help_articles/getting-started-with-skills-in-notion.md",
+    "sections": [
+      "[**What are skills**?](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#what-are-skills)",
+      "[What work should become a skill?](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#what-work-should-become-a-skill)",
+      "[Build your first skill](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#build-your-first-skill)",
+      "[Find and enable your skills in the skills library](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#find-and-enable-your-skills-in-the-skills-library)",
+      "[**Where skills can run**](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#where-skills-can-run)",
+      "[Use skills with Notion Agent](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#use-skills-with-notion-agent)",
+      "[**Use skills on a page**](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#use-skills-on-a-page)",
+      "[Use skills with Custom Agents](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#use-skills-with-custom-agents)",
+      "[Use your skills with local agents outside Notion](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#use-your-skills-with-local-agents-outside-notion)",
+      "[**Organize and share skills with your t**eam](/help/guides/getting-started-with-skills-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#organize-and-share-skills-with-your-t)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-176",
+    "title": "How to build a data agent in Notion",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/how-to-build-a-data-agent-in-notion",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-to-build-a-data-agent-in-notion.md",
+    "sections": [
+      "[**Design your data agent with a three-part framework**](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#design-your-data-agent-with-a-three-part-framework)",
+      "[**Control what your data agent can access**](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#control-what-your-data-agent-can-access)",
+      "[**Give your agent the right context**](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#give-your-agent-the-right-context)",
+      "[**What to include in your agent’s instructions**](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#what-to-include-in-your-agent%E2%80%99s-instructions)",
+      "[How to keep context up to date](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-to-keep-context-up-to-date)",
+      "[How to check what the agent queried](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-to-check-what-the-agent-queried)",
+      "[How to check your agent's answers](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-to-check-your-agent's-answers)",
+      "[Appendix](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#appendix)",
+      "[1. Example: review and apply context changes](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#1.-example-review-and-apply-context-changes)",
+      "[2. Example: logging instructions and Snowflake query history](/help/guides/how-to-build-a-data-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#2.-example-logging-instructions-and-snowflake-query-history)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-177",
+    "title": "Get started with your Notion Agent",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/get-started-with-your-personal-agent-in-notion",
+    "updated_at": "",
+    "file_path": "data/help_articles/get-started-with-your-personal-agent-in-notion.md",
+    "sections": [
+      "[How your Agent works in Notion](/help/guides/get-started-with-your-personal-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-your-agent-works-in-notion)",
+      "[**Create, query, and edit databases**](/help/guides/get-started-with-your-personal-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#create-query-and-edit-databases)",
+      "[Create and edit pages](/help/guides/get-started-with-your-personal-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#create-and-edit-pages)",
+      "[Search and analyze content across Notion, connected tools, and the web](/help/guides/get-started-with-your-personal-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#search-and-analyze-content-across-notion-connected-tools-and-the-web)",
+      "[Schedule meetings](/help/guides/get-started-with-your-personal-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#schedule-meetings)",
+      "[Run work on a repeating schedule](/help/guides/get-started-with-your-personal-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#run-work-on-a-repeating-schedule)",
+      "[Personalize your Agent](/help/guides/get-started-with-your-personal-agent-in-notion?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#personalize-your-agent)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-178",
+    "title": "Getting started with page customization",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/getting-started-with-page-customization",
+    "updated_at": "",
+    "file_path": "data/help_articles/getting-started-with-page-customization.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-179",
+    "title": "Build a journal in Notion",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/journal",
+    "updated_at": "",
+    "file_path": "data/help_articles/journal.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-180",
+    "title": "Comments & discussions",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/comments-and-discussions",
+    "updated_at": "",
+    "file_path": "data/help_articles/comments-and-discussions.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-181",
+    "title": "Types of content blocks",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/types-of-content-blocks",
+    "updated_at": "",
+    "file_path": "data/help_articles/types-of-content-blocks.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-182",
+    "title": "Build a quick notes page in Notion",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/quick-notes",
+    "updated_at": "",
+    "file_path": "data/help_articles/quick-notes.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-183",
+    "title": "A connected workspace for product teams to collaborate, ideate and launch",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch",
+    "updated_at": "",
+    "file_path": "data/help_articles/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch.md",
+    "sections": [
+      "[One home for all your team’s work](/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#one-home-for-all-your-team%E2%80%99s-work)",
+      "[Bring your knowledge to life with a team wiki](/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#bring-your-knowledge-to-life-with-a-team-wiki)",
+      "[Create customizable, dynamic product documents](/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#create-customizable-dynamic-product-documents)",
+      "[Keep track of your team’s work with Projects & Tasks databases](/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#keep-track-of-your-team%E2%80%99s-work-with-projects-&-tasks-databases)",
+      "[Roadmaps that everyone can follow](/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#roadmaps-that-everyone-can-follow)",
+      "[A strong note-taking system where meetings lead to action](/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#a-strong-note-taking-system-where-meetings-lead-to-action)",
+      "[Build a smart, dynamic workspace for everyone](/help/guides/connected-workspace-for-product-teams-to-collaborate-ideate-and-launch?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#build-a-smart-dynamic-workspace-for-everyone)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-184",
+    "title": "Creating links & backlinks",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/creating-links-and-backlinks",
+    "updated_at": "",
+    "file_path": "data/help_articles/creating-links-and-backlinks.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-185",
+    "title": "Use link previews to collaborate, manage projects, and ship faster",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/manage-projects-using-link-previews",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-projects-using-link-previews.md",
+    "sections": [
+      "[Get clarity on the work happening in other tools](/help/guides/manage-projects-using-link-previews?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#get-clarity-on-the-work-happening-in-other-tools)",
+      "[Build your workflows around people, not tools](/help/guides/manage-projects-using-link-previews?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#build-your-workflows-around-people-not-tools)",
+      "[Manage your projects with ease](/help/guides/manage-projects-using-link-previews?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#manage-your-projects-with-ease)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-186",
+    "title": "A documents database tailored for product teams",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/documents-database-for-product-teams",
+    "updated_at": "",
+    "file_path": "data/help_articles/documents-database-for-product-teams.md",
+    "sections": [
+      "[**Product documents database: tour the template**](/help/guides/documents-database-for-product-teams?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#product-documents-database-tour-the-template)",
+      "[Different ways to customize the docs database](/help/guides/documents-database-for-product-teams?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#different-ways-to-customize-the-docs-database)",
+      "[Designing Notion docs: tips and tricks for product managers](/help/guides/documents-database-for-product-teams?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#designing-notion-docs-tips-and-tricks-for-product-managers)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-187",
+    "title": "Embeds in Notion: A comprehensive guide for teams",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/embeds-in-notion-a-comprehensive-guide-for-teams",
+    "updated_at": "",
+    "file_path": "data/help_articles/embeds-in-notion-a-comprehensive-guide-for-teams.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-188",
+    "title": "A guide to connecting projects and meeting notes",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/a-guide-to-connecting-projects-and-meeting-notes",
+    "updated_at": "",
+    "file_path": "data/help_articles/a-guide-to-connecting-projects-and-meeting-notes.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-189",
+    "title": "How visual link previews can streamline team collaboration",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/visual-link-previews-streamline-collaboration",
+    "updated_at": "",
+    "file_path": "data/help_articles/visual-link-previews-streamline-collaboration.md",
+    "sections": [
+      "[How to use link previews](/help/guides/visual-link-previews-streamline-collaboration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#how-to-use-link-previews)",
+      "[Visualize your information in one place](/help/guides/visual-link-previews-streamline-collaboration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#visualize-your-information-in-one-place)",
+      "[A process that prioritizes collaboration](/help/guides/visual-link-previews-streamline-collaboration?_ck=3217d825eed0c6bf7a330a82f0fc3f3ba1f333cf0f8b2bc6a6ec42a28fc51af3#a-process-that-prioritizes-collaboration)",
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-190",
+    "title": "Using Notion for product requirement documents",
+    "category": "General",
+    "url": "https://www.notion.com/help/guides/using-notion-for-product-requirement-documents",
+    "updated_at": "",
+    "file_path": "data/help_articles/using-notion-for-product-requirement-documents.md",
+    "sections": [
+      "Start with a template"
+    ]
+  },
+  {
+    "article_id": "KB-191",
+    "title": "Set up Jira Cloud",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/set-up-jira-cloud",
+    "updated_at": "",
+    "file_path": "data/help_articles/set-up-jira-cloud.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-192",
+    "title": "Learn how Jira products work",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/learn-how-jira-products-work",
+    "updated_at": "",
+    "file_path": "data/help_articles/learn-how-jira-products-work.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-193",
+    "title": "What is the Jira family of apps?",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/what-is-the-jira-family-of-products",
+    "updated_at": "",
+    "file_path": "data/help_articles/what-is-the-jira-family-of-products.md",
+    "sections": [
+      "App features and spaces",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-194",
+    "title": "Get started with Jira Cloud",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/get-started-with-jira-software-cloud",
+    "updated_at": "",
+    "file_path": "data/help_articles/get-started-with-jira-software-cloud.md",
+    "sections": [
+      "A brief overview of Jira",
+      "Quick start guide",
+      "Best practices",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-195",
+    "title": "Administer Jira Cloud",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/administer-jira-software-cloud",
+    "updated_at": "",
+    "file_path": "data/help_articles/administer-jira-software-cloud.md",
+    "sections": [
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-196",
+    "title": "Use Jira Cloud on Apple and Android devices",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-on-apple-and-android-devices",
+    "updated_at": "",
+    "file_path": "data/help_articles/use-jira-cloud-on-apple-and-android-devices.md",
+    "sections": [
+      "View documentation for:",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-197",
+    "title": "Get help with Jira Cloud",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/get-help-with-jira-software-cloud",
+    "updated_at": "",
+    "file_path": "data/help_articles/get-help-with-jira-software-cloud.md",
+    "sections": [
+      "How can we help you?",
+      "About our help resources",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-198",
+    "title": "Access a space",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/access-a-project",
+    "updated_at": "",
+    "file_path": "data/help_articles/access-a-project.md",
+    "sections": [
+      "Access a space",
+      "View a space's work items",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-199",
+    "title": "Use Jira Cloud with other Atlassian apps",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-with-other-atlassian-products",
+    "updated_at": "",
+    "file_path": "data/help_articles/use-jira-cloud-with-other-atlassian-products.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-200",
+    "title": "How to add new Atlassian apps from Jira",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/how-to-add-new-atlassian-products-from-jira",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-to-add-new-atlassian-products-from-jira.md",
+    "sections": [
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-201",
+    "title": "Use Jira Cloud with Bitbucket",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-with-bitbucket",
+    "updated_at": "",
+    "file_path": "data/help_articles/use-jira-cloud-with-bitbucket.md",
+    "sections": [
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-202",
+    "title": "Use Jira Cloud with Confluence",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-with-confluence",
+    "updated_at": "",
+    "file_path": "data/help_articles/use-jira-cloud-with-confluence.md",
+    "sections": [
+      "What is Confluence?",
+      "Why use Confluence with Jira",
+      "What Confluence can do",
+      "Confluence features for Jira users",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-203",
+    "title": "Use Jira Cloud with other apps",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-with-other-applications",
+    "updated_at": "",
+    "file_path": "data/help_articles/use-jira-cloud-with-other-applications.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-204",
+    "title": "Configure development tools",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-development-tools",
+    "updated_at": "",
+    "file_path": "data/help_articles/configure-development-tools.md",
+    "sections": [
+      "Connecting Jira to your development tools",
+      "Configuring Jira and your development tools",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-205",
+    "title": "Configure collaboration tools",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-collaboration-tools",
+    "updated_at": "",
+    "file_path": "data/help_articles/configure-collaboration-tools.md",
+    "sections": [
+      "Connecting Jira to your collaboration tools",
+      "Feature overview",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-206",
+    "title": "Use Jira Cloud for Sheets",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-jira-cloud-for-sheets",
+    "updated_at": "",
+    "file_path": "data/help_articles/use-jira-cloud-for-sheets.md",
+    "sections": [
+      "Add the Jira Cloud add-on to Google Sheets",
+      "Connect your Jira Cloud site with Google Sheets",
+      "Import data from Jira",
+      "Troubleshooting and workarounds",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-207",
+    "title": "What is the space toolchain in Jira?",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/what-is-the-connections-feature",
+    "updated_at": "",
+    "file_path": "data/help_articles/what-is-the-connections-feature.md",
+    "sections": [
+      "Discover and integrate apps",
+      "Using the toolchain page",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-208",
+    "title": "Integrate Jira Cloud with Gmail",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/integrate-jira-cloud-with-gmail",
+    "updated_at": "",
+    "file_path": "data/help_articles/integrate-jira-cloud-with-gmail.md",
+    "sections": [
+      "Top features",
+      "Before you begin",
+      "Install the Jira Cloud for Gmail app",
+      "Preview Jira links in an email",
+      "Choose how link previews appear",
+      "Create a work item from an email",
+      "Edit or comment on a work item in Gmail",
+      "Read an AI summary of a work item",
+      "Attach an email to an existing work item",
+      "Uninstall the Jira Cloud for Gmail app",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-209",
+    "title": "Automate what build and deployment events are sent from Jenkins to Jira",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/setup-decisions-necessary-when-connecting-jenkins-to-jira-software-cloud",
+    "updated_at": "",
+    "file_path": "data/help_articles/setup-decisions-necessary-when-connecting-jenkins-to-jira-software-cloud.md",
+    "sections": [
+      "Is automation appropriate for your team?",
+      "Setup options",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-210",
+    "title": "Import data into Jira",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/import-data-into-jira",
+    "updated_at": "",
+    "file_path": "data/help_articles/import-data-into-jira.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-211",
+    "title": "Prepare a CSV file for import",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/prepare-a-csv-file-for-import",
+    "updated_at": "",
+    "file_path": "data/help_articles/prepare-a-csv-file-for-import.md",
+    "sections": [
+      "Tips for preparing your CSV",
+      "Handle custom fields",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-212",
+    "title": "Use a configuration file for space imports",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/use-a-configuration-file-for-project-imports",
+    "updated_at": "",
+    "file_path": "data/help_articles/use-a-configuration-file-for-project-imports.md",
+    "sections": [
+      "Download a configuration file",
+      "Upload a configuration file",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-213",
+    "title": "Import data to Jira using a CSV file",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/import-data-to-a-software-project-using-a-csv-file",
+    "updated_at": "",
+    "file_path": "data/help_articles/import-data-to-a-software-project-using-a-csv-file.md",
+    "sections": [
+      "Import data into a new space in Jira",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-214",
+    "title": "Map CSV data to Jira fields",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/mapping-csv-data-to-jira-fields",
+    "updated_at": "",
+    "file_path": "data/help_articles/mapping-csv-data-to-jira-fields.md",
+    "sections": [
+      "Import dates and times",
+      "Map columns to fields",
+      "Custom fields",
+      "Map column data to a custom field",
+      "System and custom fields in Jira",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-215",
+    "title": "Map column data to work types",
+    "category": "General",
+    "url": "https://support.atlassian.com/jira-software-cloud/docs/map-column-data-to-issue-types",
+    "updated_at": "",
+    "file_path": "data/help_articles/map-column-data-to-issue-types.md",
+    "sections": [
+      "Structure your hierarchy",
+      "Map CSV column to work type field",
+      "Map values to Jira work types",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-216",
+    "title": "How billing works with Trello Premium and Standard",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/how-billing-works-with-trello-premium-and-standard",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-billing-works-with-trello-premium-and-standard.md",
+    "sections": [
+      "Each Workspace is upgraded and billed separately",
+      "Workspace subscriptions are billed per Workspace members and multi-board guest",
+      "Seats are transferrable",
+      "Single-board guests are free",
+      "Observers",
+      "Change to another plan, or cancel a subscription",
+      "Pay monthly or annually",
+      "Get a refund",
+      "Find the cost to upgrade a Workspace",
+      "Change the credit card",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-217",
+    "title": "Getting started",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/getting-started",
+    "updated_at": "",
+    "file_path": "data/help_articles/getting-started-35e0e4.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-218",
+    "title": "Get started with the Trello guide",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/getting-started-with-trello-video-demo",
+    "updated_at": "",
+    "file_path": "data/help_articles/getting-started-with-trello-video-demo.md",
+    "sections": [
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-219",
+    "title": "Which Trello plan is best for me?",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/which-trello-plan-is-best-for-me",
+    "updated_at": "",
+    "file_path": "data/help_articles/which-trello-plan-is-best-for-me.md",
+    "sections": [
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-220",
+    "title": "How to use Trello like a pro",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/how-to-use-trello-like-a-pro",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-to-use-trello-like-a-pro.md",
+    "sections": [
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-221",
+    "title": "Using Trello",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/using-trello",
+    "updated_at": "",
+    "file_path": "data/help_articles/using-trello.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-222",
+    "title": "Add and customize cards and lists",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/add-and-customize-cards-and-lists",
+    "updated_at": "",
+    "file_path": "data/help_articles/add-and-customize-cards-and-lists.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-223",
+    "title": "Add a card",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/adding-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/adding-cards.md",
+    "sections": [
+      "Add a card",
+      "Edit a card",
+      "Add a card to the top or middle of a list",
+      "Add a card from a template",
+      "Add cards in Trello mobile",
+      "Add a card from anywhere using our desktop app",
+      "See Also",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-224",
+    "title": "Add a card cover",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/what-is-a-card-cover",
+    "updated_at": "",
+    "file_path": "data/help_articles/what-is-a-card-cover.md",
+    "sections": [
+      "Cover size",
+      "Add a cover to a card",
+      "Disable card covers on a board",
+      "Add a card cover on Trello mobile",
+      "Create a card cover with AI",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-225",
+    "title": "Add a Custom Field to a card",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/using-custom-fields",
+    "updated_at": "",
+    "file_path": "data/help_articles/using-custom-fields.md",
+    "sections": [
+      "Create a Custom Field",
+      "Move and copy cards with Custom Fields",
+      "Edit or delete a Custom Field",
+      "Reorder Custom Fields",
+      "Custom Field data in board exports",
+      "Filter a board by Custom Field data",
+      "Custom Field limits",
+      "Custom Fields Power-Up",
+      "What happens to Custom Fields on the Free plan",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-226",
+    "title": "Add a due date or start date to a card",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/adding-dates-to-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/adding-dates-to-cards.md",
+    "sections": [
+      "Add and edit dates on a card",
+      "Add a start date",
+      "Mark a card as complete",
+      "Remove a date from a card",
+      "Due date badge color meanings",
+      "Due date reminders",
+      "Due date reminders on Trello mobile",
+      "Due date recurring",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-227",
+    "title": "Add a label to a card",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/adding-labels-to-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/adding-labels-to-cards.md",
+    "sections": [
+      "Add a label",
+      "Remove a label",
+      "View label names",
+      "Copying labels to another board",
+      "Editing labels",
+      "Using colorblind friendly mode",
+      "Labels suggestions",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-228",
+    "title": "Add an attachment to a card",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/adding-attachments-to-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/adding-attachments-to-cards.md",
+    "sections": [
+      "Add an attachment",
+      "Delete an attachment",
+      "Card Covers",
+      "Preview And Download Attachments",
+      "Limitations",
+      "Attachment security",
+      "Local file links",
+      "See Also",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-229",
+    "title": "Add custom stickers to cards",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/adding-and-removing-stickers-from-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/adding-and-removing-stickers-from-cards.md",
+    "sections": [
+      "Add a sticker to a card",
+      "Remove a sticker from a card",
+      "Upload custom stickers",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-230",
+    "title": "Add, delete, and manage checklists",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/adding-checklists-to-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/adding-checklists-to-cards.md",
+    "sections": [
+      "Add a checklist",
+      "Add items to a checklist",
+      "AI-generated checklists",
+      "Add a due date or assign a person to a checklist item",
+      "Rearrange items in a checklist",
+      "Delete a checklist or checklist item",
+      "Hide checked items",
+      "Checklist progress",
+      "Convert a checklist item into a card",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-231",
+    "title": "Archive or delete a card",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/archiving-and-deleting-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/archiving-and-deleting-cards.md",
+    "sections": [
+      "Archiving cards",
+      "Unarchiving cards",
+      "Deleting cards",
+      "See Also",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-232",
+    "title": "Archive or delete a list",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/archiving-lists-deleting-lists",
+    "updated_at": "",
+    "file_path": "data/help_articles/archiving-lists-deleting-lists.md",
+    "sections": [
+      "Archive a list",
+      "Return an archived list to your board",
+      "Delete a list",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-233",
+    "title": "Card mirroring",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/mirroring-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/mirroring-cards.md",
+    "sections": [
+      "Mirror a card",
+      "View a Mirror card",
+      "Edit or view the source card",
+      "Remove a Mirror card",
+      "Expand or collapse details on Mirror cards",
+      "Example use cases",
+      "Link cards vs. Mirror cards",
+      "One-way sync",
+      "Mirror cards on mobile",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-234",
+    "title": "Card types",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/card-types",
+    "updated_at": "",
+    "file_path": "data/help_articles/card-types.md",
+    "sections": [
+      "Template cards",
+      "Board cards",
+      "Separator cards",
+      "Mirror cards",
+      "Link cards",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-235",
+    "title": "Change the color of a list",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/change-the-color-of-a-list",
+    "updated_at": "",
+    "file_path": "data/help_articles/change-the-color-of-a-list.md",
+    "sections": [
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-236",
+    "title": "Collapse or expand a list",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/collapse-or-expand-a-list",
+    "updated_at": "",
+    "file_path": "data/help_articles/collapse-or-expand-a-list.md",
+    "sections": [
+      "Collapse or expand all lists on your board",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-237",
+    "title": "Copy a card, list, or board",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/copying-cards-lists-or-boards",
+    "updated_at": "",
+    "file_path": "data/help_articles/copying-cards-lists-or-boards.md",
+    "sections": [
+      "Cards",
+      "Select multiple cards",
+      "Copy selected cards",
+      "Lists",
+      "Boards",
+      "Bonus! Checklists on cards",
+      "See Also",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-238",
+    "title": "Create a template card",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/creating-template-cards",
+    "updated_at": "",
+    "file_path": "data/help_articles/creating-template-cards.md",
+    "sections": [
+      "Edit a template card",
+      "Delete a template card",
+      "Create a new card from a template",
+      "Make a template card into a normal card",
+      "Hide a template card",
+      "Share a template card with other boards",
+      "Template cards on mobile",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-239",
+    "title": "Create cards by email",
+    "category": "General",
+    "url": "https://support.atlassian.com/trello/docs/creating-cards-by-email",
+    "updated_at": "",
+    "file_path": "data/help_articles/creating-cards-by-email.md",
+    "sections": [
+      "Send an email to your board",
+      "Send an email to your Inbox",
+      "Summarize emails with AI",
+      "Add a comment to a card by email",
+      "Email threads and duplicate cards",
+      "Change your email-to-board address",
+      "Change your unique Inbox email address",
+      "Attachment limits",
+      "Email formatting tips",
+      "Still need help?"
+    ]
+  },
+  {
+    "article_id": "KB-240",
+    "title": "Community – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/categories/360002772634",
+    "updated_at": "",
+    "file_path": "data/help_articles/360002772634.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-241",
+    "title": "Work across Figma – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/categories/23556790977431-Work-across-Figma",
+    "updated_at": "",
+    "file_path": "data/help_articles/work-across-figma.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-242",
+    "title": "Figma AI – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/sections/24369548041111-Figma-AI",
+    "updated_at": "",
+    "file_path": "data/help_articles/figma-ai.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-243",
+    "title": "About Figma AI – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/sections/31803050978967-About-Figma-AI",
+    "updated_at": "",
+    "file_path": "data/help_articles/about-figma-ai.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-244",
+    "title": "Get started with Figma AI – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/23870272542231-Get-started-with-Figma-AI",
+    "updated_at": "",
+    "file_path": "data/help_articles/get-started-with-figma-ai.md",
+    "sections": [
+      "Work with the Figma agent",
+      "Explore interactive ideas with code layers",
+      "Build with Figma Make",
+      "Use individual AI tools",
+      "Why don't I have access to AI features?",
+      "Best practices when using AI tools",
+      "Additional resources"
+    ]
+  },
+  {
+    "article_id": "KB-245",
+    "title": "How Figma AI credits work – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/33459875669015-How-Figma-AI-credits-work",
+    "updated_at": "",
+    "file_path": "data/help_articles/how-figma-ai-credits-work.md",
+    "sections": [
+      "AI credits by plan and seat",
+      "Credit consumption",
+      "Track how many credits you have left",
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "article_id": "KB-246",
+    "title": "AI credit updates FAQ – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/42614902212887-AI-credit-updates-FAQ",
+    "updated_at": "",
+    "file_path": "data/help_articles/ai-credit-updates-faq.md",
+    "sections": [
+      "AI credit add-ons now include more credits",
+      "Both the Figma agent in Figma Design and Weave tools are generally available"
+    ]
+  },
+  {
+    "article_id": "KB-247",
+    "title": "Purchase Figma AI credits – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/35865276858647-Purchase-Figma-AI-credits",
+    "updated_at": "",
+    "file_path": "data/help_articles/purchase-figma-ai-credits.md",
+    "sections": [
+      "How AI credits work",
+      "Seat credits",
+      "Purchase additional credits",
+      "Respond to credit requests",
+      "Related resources",
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "article_id": "KB-248",
+    "title": "Track AI credit usage and set limits – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/41944442159767-Track-AI-credit-usage-and-set-limits",
+    "updated_at": "",
+    "file_path": "data/help_articles/track-ai-credit-usage-and-set-limits.md",
+    "sections": [
+      "Paid credit access options",
+      "Set paid credit access for individual users",
+      "Set default paid credit access for your organization (Enterprise only)",
+      "Track usage in the admin dashboard",
+      "Track usage with the AI Usage API",
+      "What happens when someone reaches their limit",
+      "Related resources"
+    ]
+  },
+  {
+    "article_id": "KB-249",
+    "title": "Figma agent – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/sections/41274694599575-Figma-agent",
+    "updated_at": "",
+    "file_path": "data/help_articles/figma-agent.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-250",
+    "title": "Work with the Figma agent in design files – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/37998629035799-Work-with-the-Figma-agent-in-design-files",
+    "updated_at": "",
+    "file_path": "data/help_articles/work-with-the-figma-agent-in-design-files.md",
+    "sections": [
+      "Work with the agent",
+      "Currently supported features",
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "article_id": "KB-251",
+    "title": "Work with the Figma agent in FigJam boards – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/42091138637079-Work-with-the-Figma-agent-in-FigJam-boards",
+    "updated_at": "",
+    "file_path": "data/help_articles/work-with-the-figma-agent-in-figjam-boards.md",
+    "sections": [
+      "Work with the agent in FigJam boards",
+      "Ways to use the agent",
+      "Supported features",
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "article_id": "KB-252",
+    "title": "Work with the Figma agent in slide decks – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/42091139542679-Work-with-the-Figma-agent-in-slide-decks",
+    "updated_at": "",
+    "file_path": "data/help_articles/work-with-the-figma-agent-in-slide-decks.md",
+    "sections": [
+      "Work with the agent in Slides",
+      "Ways to use the agent",
+      "Supported features",
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "article_id": "KB-253",
+    "title": "Best practices for optimizing AI credits with the Figma agent – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/43707097479575-Best-practices-for-optimizing-AI-credits-with-the-Figma-agent",
+    "updated_at": "",
+    "file_path": "data/help_articles/best-practices-for-optimizing-ai-credits-with-the-figma-agent.md",
+    "sections": [
+      "Key moments that affect credit consumption",
+      "Before you start working",
+      "During your session",
+      "Over time",
+      "If you run out of credits",
+      "Related resources"
+    ]
+  },
+  {
+    "article_id": "KB-254",
+    "title": "Manage chat visibility for the Figma agent – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/41272399602583-Manage-chat-visibility-for-the-Figma-agent",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-chat-visibility-for-the-figma-agent.md",
+    "sections": [
+      "Change who can access a chat",
+      "Share a link to a chat",
+      "Frequently asked questions"
+    ]
+  },
+  {
+    "article_id": "KB-255",
+    "title": "Generative tools – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/sections/31803060951959-Generative-tools",
+    "updated_at": "",
+    "file_path": "data/help_articles/generative-tools.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-256",
+    "title": "View code for generated plugins and shaders – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/43029371170071-View-code-for-generated-plugins-and-shaders",
+    "updated_at": "",
+    "file_path": "data/help_articles/view-code-for-generated-plugins-and-shaders.md",
+    "sections": [
+      "View code for a shader",
+      "View code for your generated plugin",
+      "Copy and download code",
+      "Update the code"
+    ]
+  },
+  {
+    "article_id": "KB-257",
+    "title": "Manage shaders as a creator – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/43029079744151-Manage-shaders-as-a-creator",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-shaders-as-a-creator.md",
+    "sections": [
+      "Find your shader",
+      "Update your shader",
+      "Remove your shader",
+      "Cancel your shader under review",
+      "Access version history",
+      "Provide support"
+    ]
+  },
+  {
+    "article_id": "KB-258",
+    "title": "Manage generative plugins as a creator – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/43029048128023-Manage-generative-plugins-as-a-creator",
+    "updated_at": "",
+    "file_path": "data/help_articles/manage-generative-plugins-as-a-creator.md",
+    "sections": [
+      "Find your generative plugin",
+      "Update your generative plugin",
+      "Remove your generative plugin",
+      "Cancel your plugin under review",
+      "Access version history",
+      "Provide support"
+    ]
+  },
+  {
+    "article_id": "KB-259",
+    "title": "Generate plugins with the Figma agent – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/43028920030743-Generate-plugins-with-the-Figma-agent",
+    "updated_at": "",
+    "file_path": "data/help_articles/generate-plugins-with-the-figma-agent.md",
+    "sections": [
+      "What are generative plugins?",
+      "Make your own plugin",
+      "Share your plugin",
+      "Continue your learning journey",
+      "FAQ"
+    ]
+  },
+  {
+    "article_id": "KB-260",
+    "title": "Create shaders with the Figma agent – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/41147702210071-Create-shaders-with-the-Figma-agent",
+    "updated_at": "",
+    "file_path": "data/help_articles/create-shaders-with-the-figma-agent.md",
+    "sections": [
+      "What are shaders?",
+      "Make your own shader",
+      "Share your shader",
+      "Extend to other Figma surfaces",
+      "Continue your learning journey",
+      "FAQ"
+    ]
+  },
+  {
+    "article_id": "KB-261",
+    "title": "Text tools – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/sections/31803079765271-Text-tools",
+    "updated_at": "",
+    "file_path": "data/help_articles/text-tools.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-262",
+    "title": "AI text suggestions (retired) – Figma Learn - Help Center",
+    "category": "General",
+    "url": "https://help.figma.com/hc/en-us/articles/31326388366871-AI-text-suggestions-retired",
+    "updated_at": "",
+    "file_path": "data/help_articles/ai-text-suggestions-retired.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-263",
+    "title": "Netflix Terms of Use",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/legal/termsofuse",
+    "updated_at": "",
+    "file_path": "data/help_articles/termsofuse.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-264",
+    "title": "Privacy Statement",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/legal/privacy",
+    "updated_at": "",
+    "file_path": "data/help_articles/privacy.md",
+    "sections": [
+      "Section A: Our Collection, Use, and Disclosure of Personal Information",
+      "Section B: Your Rights and Controls",
+      "Section C: Access to Account and Profiles",
+      "Section D: Cookies and other Technologies",
+      "Section E: Other Important Privacy Disclosures",
+      "Section F: Supplemental Privacy Disclosures for Certain Services",
+      "Netflix Games Supplemental Privacy Disclosures"
+    ]
+  },
+  {
+    "article_id": "KB-265",
+    "title": "Corporate Information",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/legal/corpinfo",
+    "updated_at": "",
+    "file_path": "data/help_articles/corpinfo.md",
+    "sections": [
+      "Contractual partner and point of contact for Netflix members:",
+      "Data Controller:"
+    ]
+  },
+  {
+    "article_id": "KB-266",
+    "title": "Why do TV shows and movies leave Netflix?",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/60541",
+    "updated_at": "",
+    "file_path": "data/help_articles/60541.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-267",
+    "title": "How to search and browse Netflix",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/47765",
+    "updated_at": "",
+    "file_path": "data/help_articles/47765.md",
+    "sections": [
+      "Searching",
+      "Browsing"
+    ]
+  },
+  {
+    "article_id": "KB-268",
+    "title": "How to find out about new shows and movies on Netflix",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/14422/PH",
+    "updated_at": "",
+    "file_path": "data/help_articles/ph.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-269",
+    "title": "How to manage email from Netflix",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/25",
+    "updated_at": "",
+    "file_path": "data/help_articles/25.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-270",
+    "title": "Netflix Billing and Payment Help",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/41049",
+    "updated_at": "",
+    "file_path": "data/help_articles/41049.md",
+    "sections": [
+      "​Payment methods",
+      "​Your Netflix bill",
+      "​Resolve payment issues",
+      "​Unexpected charges"
+    ]
+  },
+  {
+    "article_id": "KB-271",
+    "title": "How to download titles to watch offline",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/54816",
+    "updated_at": "",
+    "file_path": "data/help_articles/54816.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-272",
+    "title": "How to create, edit, or delete profiles",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/10421",
+    "updated_at": "",
+    "file_path": "data/help_articles/10421.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-273",
+    "title": "Netflix isn't working",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/461",
+    "updated_at": "",
+    "file_path": "data/help_articles/461.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-274",
+    "title": "How to find out if a TV show or movie is leaving Netflix",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/41298",
+    "updated_at": "",
+    "file_path": "data/help_articles/41298.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-275",
+    "title": "How Netflix licenses TV shows and movies",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/4976",
+    "updated_at": "",
+    "file_path": "data/help_articles/4976.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-276",
+    "title": "Can’t find a TV show or movie",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/125344",
+    "updated_at": "",
+    "file_path": "data/help_articles/125344.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-277",
+    "title": "How to find out about new shows and movies on Netflix",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/14422",
+    "updated_at": "",
+    "file_path": "data/help_articles/14422.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-278",
+    "title": "How to set profile maturity ratings or block titles",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/114276",
+    "updated_at": "",
+    "file_path": "data/help_articles/114276.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-279",
+    "title": "Getting started with Netflix",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/102377",
+    "updated_at": "",
+    "file_path": "data/help_articles/102377.md",
+    "sections": [
+      "Signing in",
+      "Creating profiles",
+      "Finding TV shows and movies",
+      "Managing your account",
+      "Streaming on different devices",
+      "Watching on the go"
+    ]
+  },
+  {
+    "article_id": "KB-280",
+    "title": "What is Netflix?",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/412",
+    "updated_at": "",
+    "file_path": "data/help_articles/412.md",
+    "sections": [
+      "TV Shows & Movies",
+      "Netflix content varies by region and may change over time. You can watch a variety of [award-winning Netflix originals, TV shows, movies, documentaries, and more](https://media.netflix.com/).",
+      "Supported Devices",
+      "You can watch Netflix through any [supported internet-connected device](https://help.netflix.com/en/node/14361) that offers the Netflix app, including smart TVs, game consoles, streaming media players, cable boxes, smartphones, and tablets. You can also watch Netflix on your computer using an internet browser. To get the best performance, you can review the [system requirements](https://help.netflix.com/en/node/30081) for web browser compatibility and check our [internet speed recommendations](https://help.netflix.com/en/node/306).",
+      "Plans and Pricing",
+      "Each [Netflix plan](https://help.netflix.com/en/node/24926) determines the number of devices you can watch Netflix on at the same time and whether you can watch in High Definition (HD), Full High Definition (FHD), or Ultra High Definition (UHD).",
+      "Get Started",
+      "To start watching Netflix:"
+    ]
+  },
+  {
+    "article_id": "KB-281",
+    "title": "How to turn Netflix app notifications on or off",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/64175",
+    "updated_at": "",
+    "file_path": "data/help_articles/64175.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-282",
+    "title": "How to be reminded of upcoming TV shows or movies",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/101522",
+    "updated_at": "",
+    "file_path": "data/help_articles/101522.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-283",
+    "title": "Maturity ratings for TV shows and movies on Netflix",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/2064",
+    "updated_at": "",
+    "file_path": "data/help_articles/2064.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-284",
+    "title": "How to remove titles from the 'Continue Watching' row",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/115312",
+    "updated_at": "",
+    "file_path": "data/help_articles/115312.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-285",
+    "title": "Using Netflix outside of your home",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/24853",
+    "updated_at": "",
+    "file_path": "data/help_articles/24853.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-286",
+    "title": "Privacy and Security Help Page",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/100628",
+    "updated_at": "",
+    "file_path": "data/help_articles/100628.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-287",
+    "title": "How to update Netflix account information",
+    "category": "Back to Help Home",
+    "url": "https://help.netflix.com/en/node/244",
+    "updated_at": "",
+    "file_path": "data/help_articles/244.md",
+    "sections": []
+  },
+  {
+    "article_id": "KB-288",
+    "title": "AirCover for guests",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/3218",
+    "updated_at": "",
+    "file_path": "data/help_articles/3218.md",
+    "sections": [
+      "We’ll help you get rebooked or give you a full or partial refund",
+      "How AirCover for guests works",
+      "Resolving issues during your stay",
+      "24-hour safety line",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-289",
+    "title": "Essential resources for new hosts",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/3116",
+    "updated_at": "",
+    "file_path": "data/help_articles/3116.md",
+    "sections": [
+      "Navigating your host dashboards",
+      "Starting out",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-290",
+    "title": "Cancel your home reservation as a guest",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/169",
+    "updated_at": "",
+    "file_path": "data/help_articles/169.md",
+    "sections": [
+      "Cancel a reservation",
+      "Cancellation policies for home stays",
+      "Check if you’ll receive a refund before canceling",
+      "If you're canceling because of an issue during your stay",
+      "If you cancel after check-in",
+      "What happens if you have travel insurance or Stay Protection",
+      "How canceling a home reservation affects service reservations",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-291",
+    "title": "Change the date or time of your service or experience reservation",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/1566",
+    "updated_at": "",
+    "file_path": "data/help_articles/1566.md",
+    "sections": [
+      "Reschedule if you’re within your host’s cancellation period",
+      "How to reschedule a service or experience reservation",
+      "Request to change your reservation if you’re outside your host’s cancellation period",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-292",
+    "title": "If your host cancels your home reservation",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/170",
+    "updated_at": "",
+    "file_path": "data/help_articles/170.md",
+    "sections": [
+      "Your refund if your host cancels before or after check-in",
+      "How and when you’ll receive your refund",
+      "Rebooking help if your host cancels",
+      "How we’ll let you know if your host cancels",
+      "If your host asks you to cancel",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-293",
+    "title": "Payment methods accepted",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/126",
+    "updated_at": "",
+    "file_path": "data/help_articles/126.md",
+    "sections": [
+      "Pay over time with Klarna",
+      "Payment options available in most countries",
+      "Payment options available in certain countries",
+      "Stay safe by keeping payments on Airbnb",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-294",
+    "title": "Add or remove a payment method",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/823",
+    "updated_at": "",
+    "file_path": "data/help_articles/823.md",
+    "sections": [
+      "Add a payment method",
+      "If you can't save a payment method to your account",
+      "If you still can’t add a payment method",
+      "Remove a payment method",
+      "Set a default payment method",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-295",
+    "title": "When you’ll pay for your reservation",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/92",
+    "updated_at": "",
+    "file_path": "data/help_articles/92.md",
+    "sections": [
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-296",
+    "title": "Our community policies",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/feature/1",
+    "updated_at": "",
+    "file_path": "data/help_articles/1.md",
+    "sections": [
+      "Cancellations, refunds, and reviews",
+      "Community expectations",
+      "Fostering a safe environment"
+    ]
+  },
+  {
+    "article_id": "KB-297",
+    "title": "Safety tips and guidelines",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1395/safety-tips-and-guidelines",
+    "updated_at": "",
+    "file_path": "data/help_articles/safety-tips-and-guidelines.md",
+    "sections": [
+      "General safety tips",
+      "Safety for guests on stays",
+      "Safety for guests on experiences",
+      "Host safety",
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-298",
+    "title": "Major Disruptive Events Policy",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/article/2701/extenuating-circumstances-policy-and-the-coronavirus-covid19",
+    "updated_at": "",
+    "file_path": "data/help_articles/extenuating-circumstances-policy-and-the-coronavirus-covid19.md",
+    "sections": [
+      "Overview",
+      "What events are covered",
+      "What happens if a reservation is impacted by a covered Event",
+      "What is not covered",
+      "How this policy affects hosts",
+      "Other things to be aware of",
+      "Related articles"
+    ]
+  },
+  {
+    "article_id": "KB-299",
+    "title": "Search tips",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1337",
+    "updated_at": "",
+    "file_path": "data/help_articles/1337.md",
+    "sections": [
+      "How to search",
+      "Understanding listings",
+      "Saving favorites",
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-300",
+    "title": "Booking places to stay",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1341",
+    "updated_at": "",
+    "file_path": "data/help_articles/1341.md",
+    "sections": [
+      "Booking basics",
+      "Booking requirements",
+      "Host interactions and pre-approvals",
+      "Reservation requests",
+      "Adding convenience to your stay",
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-301",
+    "title": "Booking Airbnb Experiences",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1344",
+    "updated_at": "",
+    "file_path": "data/help_articles/1344.md",
+    "sections": [
+      "Experience booking basics",
+      "Requirements for booking experiences",
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-302",
+    "title": "Booking Airbnb Services",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1679",
+    "updated_at": "",
+    "file_path": "data/help_articles/1679.md",
+    "sections": [
+      "Requirements for booking services",
+      "Service booking basics",
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-303",
+    "title": "Booking for someone else",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1697",
+    "updated_at": "",
+    "file_path": "data/help_articles/1697.md",
+    "sections": [
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-304",
+    "title": "Booking Airbnb.org stays",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1346",
+    "updated_at": "",
+    "file_path": "data/help_articles/1346.md",
+    "sections": [
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-305",
+    "title": "Messaging",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1379",
+    "updated_at": "",
+    "file_path": "data/help_articles/1379.md",
+    "sections": [
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-306",
+    "title": "Travel insurance",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1642",
+    "updated_at": "",
+    "file_path": "data/help_articles/1642.md",
+    "sections": [
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-307",
+    "title": "Reservation status",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1596",
+    "updated_at": "",
+    "file_path": "data/help_articles/1596.md",
+    "sections": [
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-308",
+    "title": "Changes as a guest",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1363",
+    "updated_at": "",
+    "file_path": "data/help_articles/1363.md",
+    "sections": [
+      "Changing a reservation",
+      "Host-initiated changes",
+      "Policies",
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-309",
+    "title": "Cancellations",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1367",
+    "updated_at": "",
+    "file_path": "data/help_articles/1367.md",
+    "sections": [
+      "Canceling a reservation",
+      "Host-initiated cancellations",
+      "Cancellation policies",
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-310",
+    "title": "Checking in",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1369",
+    "updated_at": "",
+    "file_path": "data/help_articles/1369.md",
+    "sections": [
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-311",
+    "title": "Checking out",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1643",
+    "updated_at": "",
+    "file_path": "data/help_articles/1643.md",
+    "sections": [
+      "Related topics"
+    ]
+  },
+  {
+    "article_id": "KB-312",
+    "title": "Preparing for an Airbnb Experience",
+    "category": "General",
+    "url": "https://www.airbnb.com/help/topic/1370",
+    "updated_at": "",
+    "file_path": "data/help_articles/1370.md",
+    "sections": [
+      "Related topics"
+    ]
+  }
+]

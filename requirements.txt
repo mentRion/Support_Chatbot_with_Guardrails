@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+pydantic-settings
+sqlalchemy
+chromadb
+sentence-transformers
+streamlit
+requests
+beautifulsoup4
+httpx
+python-dotenv
+# Optional LLM providers (extractive fallback works without them):
+# openai
+# anthropic
+# Tests:
+pytest
